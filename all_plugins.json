@@ -6,9 +6,9 @@
     "name": "terminal-browser",
     "description": "A real browser inside your terminal",
     "url": "https://github.com/zenbu-labs/terminal-browser",
-    "stars": 5479,
+    "stars": 5492,
     "forks": 295,
-    "openIssues": 200,
+    "openIssues": 201,
     "language": "Rust",
     "topics": [
       "browser",
@@ -23,8 +23,8 @@
       "web"
     ],
     "createdAt": "2026-07-06T16:31:11Z",
-    "updatedAt": "2026-12-23T18:39:24Z",
-    "pushedAt": "2026-12-23T22:29:45Z",
+    "updatedAt": "2026-12-24T23:54:25Z",
+    "pushedAt": "2026-12-25T01:13:22Z",
     "headCommit": "083e8c1e4f4acb4471727d313a5f92dc81e1198a",
     "manifests": [
       {
@@ -41,8 +41,8 @@
       }
     ],
     "firstSeenAt": "2026-08-11T04:31:10.754Z",
-    "starsDelta7d": 69,
-    "starsDelta30d": 717
+    "starsDelta7d": 50,
+    "starsDelta30d": 640
   },
   {
     "id": 1231135337,
@@ -51,9 +51,9 @@
     "name": "mirage",
     "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
     "url": "https://github.com/strukto-ai/mirage",
-    "stars": 4073,
+    "stars": 4076,
     "forks": 299,
-    "openIssues": 26,
+    "openIssues": 29,
     "language": "TypeScript",
     "topics": [
       "agent-sandbox",
@@ -78,9 +78,9 @@
       "virtual-terminal"
     ],
     "createdAt": "2026-05-06T17:00:48Z",
-    "updatedAt": "2026-12-23T21:31:01Z",
-    "pushedAt": "2026-12-23T12:01:31Z",
-    "headCommit": "ee43c363e34e63f3eaba311403f3e78e792080bd",
+    "updatedAt": "2026-12-24T09:54:09Z",
+    "pushedAt": "2026-12-25T02:23:20Z",
+    "headCommit": "d97b6b2bf83337b8e49b3c691b61fd067ba9d86b",
     "manifests": [
       {
         "path": "plugins/herdr/herdr-plugin.toml",
@@ -96,7 +96,7 @@
       }
     ],
     "firstSeenAt": "2026-12-01T21:30:33.067Z",
-    "starsDelta7d": 23,
+    "starsDelta7d": 18,
     "starsDelta30d": null
   },
   {
@@ -106,9 +106,9 @@
     "name": "ovis",
     "description": "Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.",
     "url": "https://github.com/ovis-sh/ovis",
-    "stars": 2476,
-    "forks": 381,
-    "openIssues": 195,
+    "stars": 2481,
+    "forks": 384,
+    "openIssues": 209,
     "language": "TypeScript",
     "topics": [
       "agentic-coding",
@@ -133,9 +133,9 @@
       "xterm"
     ],
     "createdAt": "2026-09-17T18:52:07Z",
-    "updatedAt": "2026-12-24T00:57:58Z",
-    "pushedAt": "2026-12-24T01:30:39Z",
-    "headCommit": "36b5adf5ae83adba8afdd3434b3af413964947a0",
+    "updatedAt": "2026-12-24T18:31:30Z",
+    "pushedAt": "2026-12-25T02:30:33Z",
+    "headCommit": "a553c8c26457fc5b3bb186b9a3c0f34a604e9347",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -152,7 +152,7 @@
       }
     ],
     "firstSeenAt": "2026-09-22T07:00:16.655Z",
-    "starsDelta7d": 52,
+    "starsDelta7d": 47,
     "starsDelta30d": 279
   },
   {
@@ -173,7 +173,7 @@
       "vscode"
     ],
     "createdAt": "2026-08-08T05:35:40Z",
-    "updatedAt": "2026-12-23T15:24:16Z",
+    "updatedAt": "2026-12-24T16:31:39Z",
     "pushedAt": "2026-12-05T09:29:15Z",
     "headCommit": "0cc5174d372a6d7f562db820aa37f3db7ef76aaa",
     "manifests": [
@@ -191,8 +191,8 @@
       }
     ],
     "firstSeenAt": "2026-08-20T04:31:22.682Z",
-    "starsDelta7d": 6,
-    "starsDelta30d": 59
+    "starsDelta7d": 3,
+    "starsDelta30d": 57
   },
   {
     "id": 1283376338,
@@ -224,8 +224,8 @@
     ],
     "createdAt": "2026-06-28T21:30:25Z",
     "updatedAt": "2026-12-24T00:44:03Z",
-    "pushedAt": "2026-12-23T16:13:27Z",
-    "headCommit": "3ba749cd24532a4c1b167f26614457358f51efc8",
+    "pushedAt": "2026-12-24T10:58:35Z",
+    "headCommit": "30f86630a122e56b79a2938ee0dd7bf8dcefe0a2",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -241,8 +241,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 16,
-    "starsDelta30d": 87
+    "starsDelta7d": 13,
+    "starsDelta30d": 79
   },
   {
     "id": 1225688424,
@@ -251,9 +251,9 @@
     "name": "crabbox",
     "description": "Crabbox: warm a box, sync the diff, run the suite.",
     "url": "https://github.com/openclaw/crabbox",
-    "stars": 1582,
-    "forks": 226,
-    "openIssues": 57,
+    "stars": 1584,
+    "forks": 227,
+    "openIssues": 60,
     "language": "Go",
     "topics": [
       "agent-skills",
@@ -261,9 +261,9 @@
       "remote-test-runner"
     ],
     "createdAt": "2026-04-30T14:31:48Z",
-    "updatedAt": "2026-12-23T18:41:48Z",
-    "pushedAt": "2026-12-24T01:12:42Z",
-    "headCommit": "4d5ff3dc33622eea0e79e2458a648c2bc6e5bbd4",
+    "updatedAt": "2026-12-24T23:23:26Z",
+    "pushedAt": "2026-12-25T02:28:00Z",
+    "headCommit": "b996c9e4b04c49b63024f37402a60c5b40a50ce4",
     "manifests": [
       {
         "path": "plugins/herdr/herdr-plugin.toml",
@@ -280,7 +280,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 7,
-    "starsDelta30d": 32
+    "starsDelta30d": 33
   },
   {
     "id": 1135468428,
@@ -289,9 +289,9 @@
     "name": "ttt",
     "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
     "url": "https://github.com/eugenioenko/ttt",
-    "stars": 1475,
-    "forks": 183,
-    "openIssues": 74,
+    "stars": 1483,
+    "forks": 186,
+    "openIssues": 85,
     "language": "Go",
     "topics": [
       "cli",
@@ -316,9 +316,9 @@
       "vscode-alternative"
     ],
     "createdAt": "2026-01-16T06:21:11Z",
-    "updatedAt": "2026-12-24T00:21:19Z",
-    "pushedAt": "2026-12-24T01:28:58Z",
-    "headCommit": "281a11a48b8b6a5bde9272f8f24ecda8e356dcc3",
+    "updatedAt": "2026-12-24T22:03:20Z",
+    "pushedAt": "2026-12-24T20:27:14Z",
+    "headCommit": "142ed9fb1efd9eb92fd1162e487efed30eab4b4e",
     "manifests": [
       {
         "path": "herdr-plugin/herdr-plugin.toml",
@@ -334,7 +334,7 @@
       }
     ],
     "firstSeenAt": "2026-09-04T04:30:56.783Z",
-    "starsDelta7d": 133,
+    "starsDelta7d": 95,
     "starsDelta30d": 313
   },
   {
@@ -344,9 +344,9 @@
     "name": "zoetrope",
     "description": "Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.",
     "url": "https://github.com/furkankly/zoetrope",
-    "stars": 1253,
+    "stars": 1254,
     "forks": 91,
-    "openIssues": 20,
+    "openIssues": 14,
     "language": "Rust",
     "topics": [
       "agent-visualization",
@@ -362,9 +362,9 @@
       "tui"
     ],
     "createdAt": "2026-08-18T10:48:39Z",
-    "updatedAt": "2026-12-22T13:44:38Z",
-    "pushedAt": "2026-11-03T15:24:55Z",
-    "headCommit": "b1f31dd26bd4e9e513885e39edb78d0850a5d1fe",
+    "updatedAt": "2026-12-24T10:19:17Z",
+    "pushedAt": "2026-12-25T01:03:00Z",
+    "headCommit": "9c7a164d9f9f7ab3c242356e58c9e81fb1b91504",
     "manifests": [
       {
         "path": "herdr-plugin/herdr-plugin.toml",
@@ -380,8 +380,8 @@
       }
     ],
     "firstSeenAt": "2026-09-10T17:00:49.684Z",
-    "starsDelta7d": 7,
-    "starsDelta30d": 48
+    "starsDelta7d": 5,
+    "starsDelta30d": 47
   },
   {
     "id": 1281328046,
@@ -390,7 +390,7 @@
     "name": "herdr-reviewr",
     "description": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
     "url": "https://github.com/persiyanov/herdr-reviewr",
-    "stars": 1070,
+    "stars": 1074,
     "forks": 126,
     "openIssues": 51,
     "language": "Rust",
@@ -415,7 +415,7 @@
       "tui"
     ],
     "createdAt": "2026-06-26T12:50:56Z",
-    "updatedAt": "2026-12-23T15:31:38Z",
+    "updatedAt": "2026-12-24T12:26:40Z",
     "pushedAt": "2026-12-19T06:12:36Z",
     "headCommit": "bb71050caa5d3a0b1a414527783eb7a772447f9f",
     "manifests": [
@@ -434,8 +434,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 11,
-    "starsDelta30d": 53
+    "starsDelta7d": 9,
+    "starsDelta30d": 55
   },
   {
     "id": 1304518726,
@@ -444,9 +444,9 @@
     "name": "Heeler",
     "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
     "url": "https://github.com/ZingerLittleBee/Heeler",
-    "stars": 1048,
+    "stars": 1050,
     "forks": 127,
-    "openIssues": 40,
+    "openIssues": 47,
     "language": "Swift",
     "topics": [
       "claude-code",
@@ -471,9 +471,9 @@
       "tmux"
     ],
     "createdAt": "2026-07-18T01:49:37Z",
-    "updatedAt": "2026-12-23T14:12:14Z",
-    "pushedAt": "2026-12-24T01:11:14Z",
-    "headCommit": "d1f4068fc34c44b7e9b92675d7c3b9d3e348439b",
+    "updatedAt": "2026-12-25T02:18:00Z",
+    "pushedAt": "2026-12-24T17:53:13Z",
+    "headCommit": "362b5ac2a34825bdd32b0bd27dff04799f62abc9",
     "manifests": [
       {
         "path": "plugin/herdr-plugin.toml",
@@ -490,7 +490,7 @@
     ],
     "firstSeenAt": "2026-09-09T10:31:00.266Z",
     "starsDelta7d": 21,
-    "starsDelta30d": 116
+    "starsDelta30d": 115
   },
   {
     "id": 1328358094,
@@ -499,9 +499,9 @@
     "name": "herdr-annotate",
     "description": "Annotate terminal text, review documents and agent replies in Herdr, and send the feedback straight back to the agent.",
     "url": "https://github.com/plannotator/herdr-annotate",
-    "stars": 850,
-    "forks": 28,
-    "openIssues": 6,
+    "stars": 851,
+    "forks": 29,
+    "openIssues": 5,
     "language": "Rust",
     "topics": [
       "annotation",
@@ -510,15 +510,15 @@
       "multiplexer"
     ],
     "createdAt": "2026-08-09T02:34:40Z",
-    "updatedAt": "2026-12-23T19:47:54Z",
-    "pushedAt": "2026-12-17T16:34:48Z",
-    "headCommit": "fc658b97dba44a19057b00a9dd2d10a9147e6522",
+    "updatedAt": "2026-12-24T06:16:42Z",
+    "pushedAt": "2026-12-24T21:13:04Z",
+    "headCommit": "facf8c22272c03eacc9bf85d1b098a83da457d66",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "annotate",
         "name": "Annotate",
-        "version": "0.24.0",
+        "version": "0.24.1",
         "minHerdrVersion": "0.8.0",
         "description": "Comment on terminal selections and copy annotations as agent context.",
         "platforms": [
@@ -531,7 +531,7 @@
         "path": "links/herdr-plugin.toml",
         "id": "annotate-links",
         "name": "Annotate Links",
-        "version": "0.24.0",
+        "version": "0.24.1",
         "minHerdrVersion": "0.8.0",
         "description": "Open Ctrl-clicked file:// Markdown links in Annotate (needs the Annotate Full plugin).",
         "platforms": [
@@ -543,7 +543,7 @@
     ],
     "firstSeenAt": "2026-08-27T15:31:33.789Z",
     "starsDelta7d": 7,
-    "starsDelta30d": 63
+    "starsDelta30d": 58
   },
   {
     "id": 1273792025,
@@ -554,7 +554,7 @@
     "url": "https://github.com/smarzban/herdr-file-viewer",
     "stars": 747,
     "forks": 68,
-    "openIssues": 18,
+    "openIssues": 0,
     "language": "Rust",
     "topics": [
       "file-viewer",
@@ -569,8 +569,8 @@
     ],
     "createdAt": "2026-06-18T21:58:48Z",
     "updatedAt": "2026-12-21T14:58:09Z",
-    "pushedAt": "2026-12-24T00:19:16Z",
-    "headCommit": "7c74723d27ec25eac85dceae8a32a833066a6c65",
+    "pushedAt": "2026-12-24T14:15:56Z",
+    "headCommit": "2cc51297b2416ab97b79e4d5f7d43cf625e19e4b",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -587,8 +587,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 4,
-    "starsDelta30d": 23
+    "starsDelta7d": 2,
+    "starsDelta30d": 21
   },
   {
     "id": 1304451904,
@@ -612,7 +612,7 @@
       "tui"
     ],
     "createdAt": "2026-07-17T23:08:01Z",
-    "updatedAt": "2026-12-23T07:28:40Z",
+    "updatedAt": "2026-12-25T01:05:53Z",
     "pushedAt": "2026-11-28T14:42:53Z",
     "headCommit": "d2fedf522079a0cca67e9aada8ab84e991ec1fcc",
     "manifests": [
@@ -632,7 +632,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 3,
-    "starsDelta30d": 24
+    "starsDelta30d": 22
   },
   {
     "id": 1275964022,
@@ -672,7 +672,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 4
+    "starsDelta30d": 3
   },
   {
     "id": 1311096202,
@@ -681,9 +681,9 @@
     "name": "herdr-nvim",
     "description": "Neovim, fully integrated into your herdr workspace",
     "url": "https://github.com/ChmaraX/herdr-nvim",
-    "stars": 425,
-    "forks": 64,
-    "openIssues": 6,
+    "stars": 427,
+    "forks": 65,
+    "openIssues": 8,
     "language": "Rust",
     "topics": [
       "herdr",
@@ -696,7 +696,7 @@
       "rust"
     ],
     "createdAt": "2026-07-24T14:00:24Z",
-    "updatedAt": "2026-12-23T19:41:20Z",
+    "updatedAt": "2026-12-24T14:19:40Z",
     "pushedAt": "2026-12-07T17:30:18Z",
     "headCommit": "7c6af25a9344cd01c7e20f6ff0305fc7753ade6b",
     "manifests": [
@@ -715,8 +715,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 11,
-    "starsDelta30d": 38
+    "starsDelta7d": 10,
+    "starsDelta30d": 39
   },
   {
     "id": 1288221712,
@@ -725,7 +725,7 @@
     "name": "herdr-mobile-relay",
     "description": "Approve and monitor Herdr and Rex agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.",
     "url": "https://github.com/0cv/herdr-mobile-relay",
-    "stars": 414,
+    "stars": 416,
     "forks": 63,
     "openIssues": 0,
     "language": "TypeScript",
@@ -751,7 +751,7 @@
       "webrtc"
     ],
     "createdAt": "2026-07-03T11:41:38Z",
-    "updatedAt": "2026-12-24T00:10:50Z",
+    "updatedAt": "2026-12-24T14:57:03Z",
     "pushedAt": "2026-12-18T11:35:38Z",
     "headCommit": "b1d1cf1c57c8dfe54441a78ceef4e0c74711fcac",
     "manifests": [
@@ -769,8 +769,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 5,
-    "starsDelta30d": 23
+    "starsDelta7d": 6,
+    "starsDelta30d": 25
   },
   {
     "id": 1263724492,
@@ -779,7 +779,7 @@
     "name": "herdr-plus",
     "description": "An extension for herdr, built as a first-class herdr plugin \u2014 a collection of tools that make it better: Projects and Quick Actions.",
     "url": "https://github.com/cloudmanic/herdr-plus",
-    "stars": 389,
+    "stars": 388,
     "forks": 32,
     "openIssues": 16,
     "language": "Go",
@@ -787,7 +787,7 @@
       "herdr-plugin"
     ],
     "createdAt": "2026-06-09T07:58:41Z",
-    "updatedAt": "2026-12-22T15:03:27Z",
+    "updatedAt": "2026-12-24T16:54:05Z",
     "pushedAt": "2026-09-04T05:32:34Z",
     "headCommit": "f38df3570bea8f7ca71dc1ba11bce3b123d14402",
     "manifests": [
@@ -806,8 +806,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": -1,
-    "starsDelta30d": 3
+    "starsDelta7d": -2,
+    "starsDelta30d": 2
   },
   {
     "id": 1305148975,
@@ -842,7 +842,7 @@
       }
     ],
     "firstSeenAt": "2026-08-18T13:30:47.396Z",
-    "starsDelta7d": 2,
+    "starsDelta7d": 1,
     "starsDelta30d": 10
   },
   {
@@ -876,8 +876,8 @@
     ],
     "createdAt": "2026-04-28T12:20:42Z",
     "updatedAt": "2026-12-23T19:31:19Z",
-    "pushedAt": "2026-12-24T00:58:09Z",
-    "headCommit": "1da4ed87944033d49098a11ef9a35863a6cd6bc0",
+    "pushedAt": "2026-12-25T00:45:33Z",
+    "headCommit": "9c188303fb74c11df4fc9e9e03acdc1d60454309",
     "manifests": [
       {
         "path": "herdr-plugin/herdr-plugin.toml",
@@ -893,8 +893,8 @@
       }
     ],
     "firstSeenAt": "2026-08-18T14:00:46.803Z",
-    "starsDelta7d": 3,
-    "starsDelta30d": 24
+    "starsDelta7d": 2,
+    "starsDelta30d": 23
   },
   {
     "id": 1126396638,
@@ -903,9 +903,9 @@
     "name": "memex",
     "description": "Search Claude Code, Codex, Pi, OpenCode, Github Copilot & Cursor transcripts. Resume sessions. Track tokens.",
     "url": "https://github.com/nicosuave/memex",
-    "stars": 361,
+    "stars": 362,
     "forks": 45,
-    "openIssues": 4,
+    "openIssues": 2,
     "language": "Rust",
     "topics": [
       "bm25",
@@ -927,15 +927,15 @@
       "tantivy"
     ],
     "createdAt": "2026-01-01T20:32:00Z",
-    "updatedAt": "2026-12-24T01:07:21Z",
-    "pushedAt": "2026-12-23T02:53:14Z",
-    "headCommit": "ae3e77d6d693fb29233c27a946e3e3463b0a2d9b",
+    "updatedAt": "2026-12-24T13:04:48Z",
+    "pushedAt": "2026-12-24T23:18:52Z",
+    "headCommit": "baa2518e20902e76651c262aa9875b37f9578198",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "nicosuave.memex",
         "name": "memex",
-        "version": "0.41.1",
+        "version": "0.43.0",
         "minHerdrVersion": "0.7.0",
         "description": "Session desk for your agent history: search past Claude Code / Codex / Cursor / Pi / Oh My Pi sessions and resume one into a herdr tab.",
         "platforms": [
@@ -945,7 +945,7 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 13,
+    "starsDelta7d": 8,
     "starsDelta30d": 39
   },
   {
@@ -957,7 +957,7 @@
     "url": "https://github.com/powerfooI/roamgate",
     "stars": 331,
     "forks": 44,
-    "openIssues": 0,
+    "openIssues": 1,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -977,14 +977,14 @@
     ],
     "createdAt": "2026-08-07T10:04:29Z",
     "updatedAt": "2026-12-20T13:41:58Z",
-    "pushedAt": "2026-12-21T15:31:46Z",
-    "headCommit": "a7a55086555f164e36ed7217a4d920db36de04ed",
+    "pushedAt": "2026-12-25T02:18:35Z",
+    "headCommit": "23b6ec56b71d2715b05641c81df7926d811234a2",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "roamgate",
         "name": "Roamgate",
-        "version": "0.8.19",
+        "version": "0.9.0",
         "minHerdrVersion": "0.7.2",
         "description": "Web and PWA client for Herdr: workspaces, tabs, panes, agent status, session inspection, diffs, and review annotations",
         "platforms": [
@@ -995,7 +995,7 @@
       }
     ],
     "firstSeenAt": "2026-09-03T13:01:20.975Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": -1,
     "starsDelta30d": 2
   },
   {
@@ -1007,7 +1007,7 @@
     "url": "https://github.com/smarzban/tsk",
     "stars": 328,
     "forks": 21,
-    "openIssues": 1,
+    "openIssues": 0,
     "language": "Rust",
     "topics": [
       "ai-agents",
@@ -1029,8 +1029,8 @@
     ],
     "createdAt": "2026-08-19T18:26:28Z",
     "updatedAt": "2026-12-23T04:08:10Z",
-    "pushedAt": "2026-12-23T21:58:42Z",
-    "headCommit": "0b5de635b9feef871975b3a6f2ed547ff75cf737",
+    "pushedAt": "2026-12-24T13:22:50Z",
+    "headCommit": "472ac58007f0725feacf584f6ad3a2b960f4ee78",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -1047,8 +1047,8 @@
       }
     ],
     "firstSeenAt": "2026-09-09T19:00:52.838Z",
-    "starsDelta7d": 6,
-    "starsDelta30d": 43
+    "starsDelta7d": 4,
+    "starsDelta30d": 41
   },
   {
     "id": 1345232342,
@@ -1096,8 +1096,8 @@
       }
     ],
     "firstSeenAt": "2026-08-25T22:01:25.048Z",
-    "starsDelta7d": 3,
-    "starsDelta30d": 22
+    "starsDelta7d": 1,
+    "starsDelta30d": 21
   },
   {
     "id": 1288844316,
@@ -1219,45 +1219,45 @@
       }
     ],
     "firstSeenAt": "2026-09-07T18:01:10.106Z",
-    "starsDelta7d": -1,
-    "starsDelta30d": 6
+    "starsDelta7d": 0,
+    "starsDelta30d": 4
   },
   {
-    "id": 1294885537,
-    "fullName": "qu8n/herdr-automatic-rename",
-    "owner": "qu8n",
-    "name": "herdr-automatic-rename",
-    "description": "Automatically name herdr tabs after the foreground process (like tmux) or agent session context",
-    "url": "https://github.com/qu8n/herdr-automatic-rename",
-    "stars": 208,
-    "forks": 18,
-    "openIssues": 0,
-    "language": "Shell",
+    "id": 1283233177,
+    "fullName": "devashish2203/herdr-worktrunk",
+    "owner": "devashish2203",
+    "name": "herdr-worktrunk",
+    "description": "Herdr Plugin to integrate worktrunk for git worktree management",
+    "url": "https://github.com/devashish2203/herdr-worktrunk",
+    "stars": 201,
+    "forks": 30,
+    "openIssues": 9,
+    "language": "PowerShell",
     "topics": [
-      "herdr",
       "herdr-plugin"
     ],
-    "createdAt": "2026-07-09T08:19:11Z",
-    "updatedAt": "2026-12-23T12:49:13Z",
-    "pushedAt": "2026-10-22T15:22:27Z",
-    "headCommit": "a99754357fdea3119c430fd0cad822eef9047895",
+    "createdAt": "2026-06-28T17:37:16Z",
+    "updatedAt": "2026-12-24T10:57:00Z",
+    "pushedAt": "2026-11-13T19:28:03Z",
+    "headCommit": "f9df9ba700b8a4f4d97ddfe3ea3eb345e80b880b",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
-        "id": "herdr-automatic-rename",
-        "name": "Herdr Automatic Rename",
-        "version": "0.15.0",
-        "minHerdrVersion": "0.7.1",
-        "description": "Auto-name tabs after where the work is and what is running there -- the directory, the branch, the machine reached over ssh, then the program or the task an agent reports -- and/or prefix workspaces, tabs, and agents with their 1-9 jump-key number, and show each named agent on its pane border. Each feature toggles via config.sh.",
+        "id": "worktrunk",
+        "name": "Worktrunk",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.7.0",
+        "description": "Switch, create, remove, or merge git worktrees via worktrunk",
         "platforms": [
+          "macos",
           "linux",
-          "macos"
+          "windows"
         ]
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": -2,
-    "starsDelta30d": -3
+    "starsDelta7d": 1,
+    "starsDelta30d": 4
   },
   {
     "id": 1300982703,
@@ -1298,44 +1298,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 5
-  },
-  {
-    "id": 1283233177,
-    "fullName": "devashish2203/herdr-worktrunk",
-    "owner": "devashish2203",
-    "name": "herdr-worktrunk",
-    "description": "Herdr Plugin to integrate worktrunk for git worktree management",
-    "url": "https://github.com/devashish2203/herdr-worktrunk",
-    "stars": 200,
-    "forks": 30,
-    "openIssues": 9,
-    "language": "PowerShell",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-06-28T17:37:16Z",
-    "updatedAt": "2026-12-16T10:48:32Z",
-    "pushedAt": "2026-11-13T19:28:03Z",
-    "headCommit": "f9df9ba700b8a4f4d97ddfe3ea3eb345e80b880b",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "worktrunk",
-        "name": "Worktrunk",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.7.0",
-        "description": "Switch, create, remove, or merge git worktrees via worktrunk",
-        "platforms": [
-          "macos",
-          "linux",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 3
+    "starsDelta30d": 4
   },
   {
     "id": 1282925790,
@@ -1344,7 +1307,7 @@
     "name": "herdr-navigator",
     "description": "Jump to any Herdr workspace, agent, project, session, remote, directory, or action from one fuzzy navigator.",
     "url": "https://github.com/thanhdat77/herdr-navigator",
-    "stars": 191,
+    "stars": 190,
     "forks": 35,
     "openIssues": 9,
     "language": "Rust",
@@ -1357,7 +1320,7 @@
       "workspace-manager"
     ],
     "createdAt": "2026-06-28T11:01:01Z",
-    "updatedAt": "2026-12-20T13:35:23Z",
+    "updatedAt": "2026-12-24T13:45:41Z",
     "pushedAt": "2026-11-05T03:11:05Z",
     "headCommit": "313b753b1f98f802b7d861430a13cb95a86e8dd3",
     "manifests": [
@@ -1375,8 +1338,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": -1,
-    "starsDelta30d": 1
+    "starsDelta7d": -2,
+    "starsDelta30d": 0
   },
   {
     "id": 1349306359,
@@ -1427,8 +1390,8 @@
       }
     ],
     "firstSeenAt": "2026-09-07T04:31:08.380Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta7d": 1,
+    "starsDelta30d": 0
   },
   {
     "id": 1334774389,
@@ -1482,8 +1445,8 @@
       }
     ],
     "firstSeenAt": "2026-08-15T04:00:42.490Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 10
+    "starsDelta7d": 0,
+    "starsDelta30d": 9
   },
   {
     "id": 1334494531,
@@ -1492,7 +1455,7 @@
     "name": "herdr-dagr",
     "description": "Your agent swarm as a live DAG: an orchestration graph with attempts, review gates, and evidence, in a herdr split pane.",
     "url": "https://github.com/aemrebarut/herdr-dagr",
-    "stars": 164,
+    "stars": 165,
     "forks": 11,
     "openIssues": 0,
     "language": "Rust",
@@ -1507,7 +1470,7 @@
       "tui"
     ],
     "createdAt": "2026-08-14T19:02:01Z",
-    "updatedAt": "2026-12-21T09:33:49Z",
+    "updatedAt": "2026-12-24T10:20:41Z",
     "pushedAt": "2026-08-23T06:07:01Z",
     "headCommit": "52991f9a95a2b8c11518ed66f9530d938c1ba254",
     "manifests": [
@@ -1585,6 +1548,56 @@
     "starsDelta30d": null
   },
   {
+    "id": 1479335877,
+    "fullName": "crmne/takt",
+    "owner": "crmne",
+    "name": "takt",
+    "description": "The job scheduler for your coding agents",
+    "url": "https://github.com/crmne/takt",
+    "stars": 155,
+    "forks": 14,
+    "openIssues": 1,
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "distributed-computing",
+      "herdr-mod",
+      "herdr-plugin",
+      "job-scheduler",
+      "mcp-server",
+      "orca-plugin",
+      "resource-management",
+      "sandbox",
+      "self-hosted"
+    ],
+    "createdAt": "2026-12-01T13:15:06Z",
+    "updatedAt": "2026-12-24T23:34:31Z",
+    "pushedAt": "2026-12-25T01:16:00Z",
+    "headCommit": "6564182ef9c27b45f385023c3d9c13c88294e9f2",
+    "manifests": [
+      {
+        "path": "extensions/herdr/tui/herdr-plugin.toml",
+        "id": "takt",
+        "name": "Takt",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.5",
+        "description": "Track agent limits, switch accounts and watch Takt jobs.",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-16T17:30:33.133Z",
+    "starsDelta7d": 21,
+    "starsDelta30d": null
+  },
+  {
     "id": 1331644818,
     "fullName": "jhochenbaum/herdr-hunk-diff",
     "owner": "jhochenbaum",
@@ -1621,58 +1634,8 @@
       }
     ],
     "firstSeenAt": "2026-08-14T14:30:44.241Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 3
-  },
-  {
-    "id": 1479335877,
-    "fullName": "crmne/takt",
-    "owner": "crmne",
-    "name": "takt",
-    "description": "The job scheduler for your coding agents",
-    "url": "https://github.com/crmne/takt",
-    "stars": 152,
-    "forks": 14,
-    "openIssues": 1,
-    "language": "Go",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "developer-tools",
-      "distributed-computing",
-      "herdr-mod",
-      "herdr-plugin",
-      "job-scheduler",
-      "mcp-server",
-      "orca-plugin",
-      "resource-management",
-      "sandbox",
-      "self-hosted"
-    ],
-    "createdAt": "2026-12-01T13:15:06Z",
-    "updatedAt": "2026-12-23T12:38:15Z",
-    "pushedAt": "2026-12-23T15:16:20Z",
-    "headCommit": "d8dade43763bf9ccf0dca0175b914d94fb7ea427",
-    "manifests": [
-      {
-        "path": "extensions/herdr/tui/herdr-plugin.toml",
-        "id": "takt",
-        "name": "Takt",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.5",
-        "description": "Track agent limits, switch accounts and watch Takt jobs.",
-        "platforms": [
-          "linux",
-          "macos",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-16T17:30:33.133Z",
-    "starsDelta7d": 35,
-    "starsDelta30d": null
+    "starsDelta7d": 0,
+    "starsDelta30d": 2
   },
   {
     "id": 1288737471,
@@ -1720,7 +1683,7 @@
     "url": "https://github.com/IvoryHeart/herdr-world",
     "stars": 134,
     "forks": 10,
-    "openIssues": 107,
+    "openIssues": 108,
     "language": "TypeScript",
     "topics": [
       "agent-runtime",
@@ -1740,7 +1703,7 @@
     ],
     "createdAt": "2026-08-25T22:30:05Z",
     "updatedAt": "2026-12-24T00:15:58Z",
-    "pushedAt": "2026-12-21T15:57:04Z",
+    "pushedAt": "2026-12-24T09:46:58Z",
     "headCommit": "bc7713bfba13f16a8d2cacd857a8cb48b802e79b",
     "manifests": [
       {
@@ -1758,8 +1721,8 @@
       }
     ],
     "firstSeenAt": "2026-08-29T16:31:30.674Z",
-    "starsDelta7d": 7,
-    "starsDelta30d": 58
+    "starsDelta7d": 4,
+    "starsDelta30d": 55
   },
   {
     "id": 1374235614,
@@ -1886,7 +1849,7 @@
       }
     ],
     "firstSeenAt": "2026-09-03T10:01:16.727Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 7
   },
   {
@@ -1927,7 +1890,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 2
+    "starsDelta30d": 3
   },
   {
     "id": 1255016041,
@@ -1963,7 +1926,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 2
   },
   {
     "id": 1360916274,
@@ -2012,7 +1975,7 @@
     "url": "https://github.com/lamngockhuong/termote",
     "stars": 85,
     "forks": 15,
-    "openIssues": 40,
+    "openIssues": 34,
     "language": "TypeScript",
     "topics": [
       "ai-coding-agent",
@@ -2038,14 +2001,14 @@
     ],
     "createdAt": "2026-03-20T00:51:25Z",
     "updatedAt": "2026-12-22T08:33:26Z",
-    "pushedAt": "2026-12-24T01:11:09Z",
-    "headCommit": "a326331daf56dfb3f06296ef7a083082e8b53bab",
+    "pushedAt": "2026-12-25T00:45:55Z",
+    "headCommit": "e379868940ef367a4547353722fed1ed37402fbb",
     "manifests": [
       {
         "path": "herdr-plugin/herdr-plugin.toml",
         "id": "lamngockhuong.termote",
         "name": "Termote",
-        "version": "2.50.0",
+        "version": "2.51.0",
         "minHerdrVersion": "0.7.4",
         "description": "Open the focused Herdr pane in Termote from a phone or browser: link, QR code, copy, and start or stop the server",
         "platforms": [
@@ -2094,7 +2057,7 @@
       }
     ],
     "firstSeenAt": "2026-09-24T20:30:49.754Z",
-    "starsDelta7d": 0,
+    "starsDelta7d": 1,
     "starsDelta30d": 1
   },
   {
@@ -2184,6 +2147,43 @@
     "starsDelta30d": 2
   },
   {
+    "id": 1443800771,
+    "fullName": "MattJColes/herdr-web-browser",
+    "owner": "MattJColes",
+    "name": "herdr-web-browser",
+    "description": "A web browser beside your coding agent: previews, page debugging and Chrome logins, built into herdr",
+    "url": "https://github.com/MattJColes/herdr-web-browser",
+    "stars": 79,
+    "forks": 13,
+    "openIssues": 1,
+    "language": "Rust",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-11-03T04:18:13Z",
+    "updatedAt": "2026-12-24T18:34:01Z",
+    "pushedAt": "2026-12-23T07:03:45Z",
+    "headCommit": "a0e82a78ad1dc85dcd0d39881a7a518e9fc5da29",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-web-browser",
+        "name": "herdr-web-browser",
+        "version": "1.11.1",
+        "minHerdrVersion": "0.9.0",
+        "description": "A web browser beside your coding agent: previews, page debugging (console, network) and screenshots for agents; ctrl-click localhost links to open them here.",
+        "platforms": [
+          "macos",
+          "linux",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-03T09:30:34.190Z",
+    "starsDelta7d": 4,
+    "starsDelta30d": 39
+  },
+  {
     "id": 1302277405,
     "fullName": "senna-lang/herdr-agent-usage",
     "owner": "senna-lang",
@@ -2238,7 +2238,7 @@
     "url": "https://github.com/aigorahub/herdr-lantern",
     "stars": 78,
     "forks": 9,
-    "openIssues": 19,
+    "openIssues": 52,
     "language": "Python",
     "topics": [
       "herdr-plugin"
@@ -2265,43 +2265,6 @@
     "firstSeenAt": "2026-08-18T02:30:42.346Z",
     "starsDelta7d": 0,
     "starsDelta30d": 2
-  },
-  {
-    "id": 1443800771,
-    "fullName": "MattJColes/herdr-web-browser",
-    "owner": "MattJColes",
-    "name": "herdr-web-browser",
-    "description": "A web browser beside your coding agent: previews, page debugging and Chrome logins, built into herdr",
-    "url": "https://github.com/MattJColes/herdr-web-browser",
-    "stars": 77,
-    "forks": 12,
-    "openIssues": 1,
-    "language": "Rust",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-11-03T04:18:13Z",
-    "updatedAt": "2026-12-23T04:54:42Z",
-    "pushedAt": "2026-12-23T07:03:45Z",
-    "headCommit": "a0e82a78ad1dc85dcd0d39881a7a518e9fc5da29",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-web-browser",
-        "name": "herdr-web-browser",
-        "version": "1.11.1",
-        "minHerdrVersion": "0.9.0",
-        "description": "A web browser beside your coding agent: previews, page debugging (console, network) and screenshots for agents; ctrl-click localhost links to open them here.",
-        "platforms": [
-          "macos",
-          "linux",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-03T09:30:34.190Z",
-    "starsDelta7d": 7,
-    "starsDelta30d": 38
   },
   {
     "id": 1277130605,
@@ -2342,7 +2305,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 1,
-    "starsDelta30d": 2
+    "starsDelta30d": 1
   },
   {
     "id": 1281292876,
@@ -2395,7 +2358,7 @@
     "name": "herdr-file-annotator",
     "description": "A plugin for herdr to maximize agentic development without losing touch with the actual codebase",
     "url": "https://github.com/JonasBaeumer/herdr-file-annotator",
-    "stars": 65,
+    "stars": 66,
     "forks": 5,
     "openIssues": 1,
     "language": "Rust",
@@ -2403,7 +2366,7 @@
       "herdr-plugin"
     ],
     "createdAt": "2026-08-14T16:31:36Z",
-    "updatedAt": "2026-11-01T19:27:03Z",
+    "updatedAt": "2026-12-24T07:33:27Z",
     "pushedAt": "2026-11-01T19:27:05Z",
     "headCommit": "93a63e46e572fae0d3c935fbb0996967f1c6baaf",
     "manifests": [
@@ -2421,8 +2384,8 @@
       }
     ],
     "firstSeenAt": "2026-08-15T10:30:43.407Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
+    "starsDelta7d": 1,
+    "starsDelta30d": 1
   },
   {
     "id": 1413143053,
@@ -2433,7 +2396,7 @@
     "url": "https://github.com/ericbust/namedrop",
     "stars": 64,
     "forks": 2,
-    "openIssues": 18,
+    "openIssues": 17,
     "language": "Rust",
     "topics": [
       "agent-collaboration",
@@ -2449,14 +2412,14 @@
     ],
     "createdAt": "2026-10-10T12:05:09Z",
     "updatedAt": "2026-12-20T01:30:36Z",
-    "pushedAt": "2026-12-23T20:16:29Z",
-    "headCommit": "9ee39c76ee32f87b54e200072d127b4c3495afae",
+    "pushedAt": "2026-12-24T03:05:26Z",
+    "headCommit": "2497895ecc949e0f0e868907365a3d4a9996b293",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "namedrop",
         "name": "Namedrop",
-        "version": "1.14.2",
+        "version": "1.14.3",
         "minHerdrVersion": "0.7.5",
         "description": "Name and @mention AI agents and terminal panes inside Herdr",
         "platforms": [
@@ -2516,9 +2479,9 @@
     "name": "herdr-automations",
     "description": "Scheduled tasks for your coding agents, in the terminal. A prompt, a cron line, and a fresh git worktree per run \u2014 on Herdr. One YAML file, no store, prebuilt binaries, per-automation model, catch-up after sleep, and a live board.",
     "url": "https://github.com/DnzzL/herdr-automations",
-    "stars": 57,
+    "stars": 58,
     "forks": 19,
-    "openIssues": 2,
+    "openIssues": 3,
     "language": "Go",
     "topics": [
       "ai-agents",
@@ -2534,7 +2497,7 @@
       "scheduler"
     ],
     "createdAt": "2026-08-07T20:22:51Z",
-    "updatedAt": "2026-12-24T00:20:26Z",
+    "updatedAt": "2026-12-25T01:11:30Z",
     "pushedAt": "2026-12-09T17:37:23Z",
     "headCommit": "dbb3e7d6d0d9e94f698eaf458285db2e1b0f0977",
     "manifests": [
@@ -2552,8 +2515,8 @@
       }
     ],
     "firstSeenAt": "2026-08-07T20:30:31.848Z",
-    "starsDelta7d": 6,
-    "starsDelta30d": 15
+    "starsDelta7d": 7,
+    "starsDelta30d": 16
   },
   {
     "id": 1306100351,
@@ -2667,8 +2630,8 @@
     ],
     "createdAt": "2026-06-27T04:29:01Z",
     "updatedAt": "2026-12-20T20:45:28Z",
-    "pushedAt": "2026-12-24T01:15:53Z",
-    "headCommit": "562e1fb743503f64906cab7a44d47b99f45565e4",
+    "pushedAt": "2026-12-25T00:33:28Z",
+    "headCommit": "5f13fcb2196b226a554aace17c425a84d3080648",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -2974,6 +2937,60 @@
     "starsDelta30d": 2
   },
   {
+    "id": 1375162051,
+    "fullName": "kccarlos/herdr-sheepdog",
+    "owner": "kccarlos",
+    "name": "herdr-sheepdog",
+    "description": "Manage your Herdr agent swarm by voice \u2014 hands-free, from anywhere. A voice-first agent harness for Claude Code, Codex and other coding agents, with an iPhone app.",
+    "url": "https://github.com/kccarlos/herdr-sheepdog",
+    "stars": 45,
+    "forks": 7,
+    "openIssues": 0,
+    "language": "Go",
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "deepseek",
+      "developer-tools",
+      "gemini-live",
+      "gpt-live",
+      "herdr",
+      "herdr-layout",
+      "herdr-mod",
+      "herdr-plugin",
+      "realtime-voice",
+      "speech-to-speech",
+      "tailscale",
+      "voice-agent",
+      "voice-assistant"
+    ],
+    "createdAt": "2026-09-17T23:15:49Z",
+    "updatedAt": "2026-12-25T02:05:45Z",
+    "pushedAt": "2026-12-24T22:01:32Z",
+    "headCommit": "51d46e7d54a8b37a683fb3ccaef0713dfa030b1d",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "kccarlos.sheepdog",
+        "name": "sheepdog \u2014 voice control for your agents",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.4",
+        "description": "Talk to your coding agents from your phone or a browser. Runs the sheepdog daemon next to herdr: set up, pair your phone, check, logs.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-17T17:00:54.758Z",
+    "starsDelta7d": 8,
+    "starsDelta30d": null
+  },
+  {
     "id": 1310349347,
     "fullName": "miiraheart/herdr-beads",
     "owner": "miiraheart",
@@ -3057,60 +3074,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1375162051,
-    "fullName": "kccarlos/herdr-sheepdog",
-    "owner": "kccarlos",
-    "name": "herdr-sheepdog",
-    "description": "Manage your Herdr agents by voice \u2014 hands-free, from anywhere. A voice-first agent harness for Claude Code, Codex and other coding agents, with an iPhone app.",
-    "url": "https://github.com/kccarlos/herdr-sheepdog",
-    "stars": 44,
-    "forks": 6,
-    "openIssues": 12,
-    "language": "Go",
-    "topics": [
-      "agent-harness",
-      "agent-orchestration",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "deepseek",
-      "developer-tools",
-      "gemini-live",
-      "gpt-live",
-      "herdr",
-      "herdr-layout",
-      "herdr-mod",
-      "herdr-plugin",
-      "realtime-voice",
-      "speech-to-speech",
-      "tailscale",
-      "voice-agent",
-      "voice-assistant"
-    ],
-    "createdAt": "2026-09-17T23:15:49Z",
-    "updatedAt": "2026-12-23T15:56:11Z",
-    "pushedAt": "2026-12-24T01:27:27Z",
-    "headCommit": "e2621f6abc8377e8ff4b8799152164475fe10496",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "kccarlos.sheepdog",
-        "name": "sheepdog \u2014 voice control for your agents",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.4",
-        "description": "Talk to your coding agents from your phone or a browser. Runs the sheepdog daemon next to herdr: set up, pair your phone, check, logs.",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-17T17:00:54.758Z",
-    "starsDelta7d": 11,
-    "starsDelta30d": null
-  },
-  {
     "id": 1212215459,
     "fullName": "junghan0611/entwurf",
     "owner": "junghan0611",
@@ -3162,7 +3125,7 @@
     ],
     "firstSeenAt": "2026-09-18T13:31:04.247Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 4
+    "starsDelta30d": 3
   },
   {
     "id": 1386433732,
@@ -3198,7 +3161,7 @@
       }
     ],
     "firstSeenAt": "2026-09-25T15:31:04.453Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 5
   },
   {
@@ -3210,7 +3173,7 @@
     "url": "https://github.com/pinkpixel-dev/quota",
     "stars": 41,
     "forks": 9,
-    "openIssues": 5,
+    "openIssues": 6,
     "language": "Rust",
     "topics": [
       "ai-tools",
@@ -3341,7 +3304,7 @@
     "url": "https://github.com/CodeForBreakfast/beady-eye",
     "stars": 36,
     "forks": 5,
-    "openIssues": 2,
+    "openIssues": 3,
     "language": "Rust",
     "topics": [
       "agents",
@@ -3358,14 +3321,14 @@
     ],
     "createdAt": "2026-09-06T08:56:38Z",
     "updatedAt": "2026-12-12T19:47:43Z",
-    "pushedAt": "2026-12-23T20:11:16Z",
-    "headCommit": "1337c357896c0bc438f9b28e54e8cc28058eb0f6",
+    "pushedAt": "2026-12-24T21:17:07Z",
+    "headCommit": "9a192452212a2b5eb2dc76408f1b47c087dc99dc",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "codeforbreakfast.beady-eye",
         "name": "beady-eye",
-        "version": "0.55.0",
+        "version": "0.55.1",
         "minHerdrVersion": "0.9.1",
         "description": "Opens bdi in a split beside the focused pane: the trees of work in that pane's project, with what each agent is doing beside its bead. Part of beady-eye.",
         "platforms": [
@@ -3376,7 +3339,7 @@
     ],
     "firstSeenAt": "2026-09-25T16:01:10.355Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 6
+    "starsDelta30d": 5
   },
   {
     "id": 1305162419,
@@ -3414,7 +3377,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 3
+    "starsDelta30d": 2
   },
   {
     "id": 1297859748,
@@ -3675,7 +3638,7 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -3726,22 +3689,22 @@
     "description": "A Herdr plugin that will automatically prompt the running AI Coding CLI on-behalf of you via Herdr API. The plugin has training mode which learn from your actions and also has guards to prevent dangerous/malicious actions to be performed. Once it has been trained with enough interaction you can let it run on Full-Self Prompting mode (FSP)",
     "url": "https://github.com/0xGosu/herdr-auto-pilot",
     "stars": 34,
-    "forks": 1,
-    "openIssues": 3,
+    "forks": 2,
+    "openIssues": 0,
     "language": "Go",
     "topics": [
       "herdr-plugin"
     ],
     "createdAt": "2026-07-09T10:25:12Z",
     "updatedAt": "2026-12-18T13:14:54Z",
-    "pushedAt": "2026-12-23T20:02:09Z",
-    "headCommit": "4dcb669a9306c1783b491658a9fdfd766f4f0305",
+    "pushedAt": "2026-12-24T18:53:25Z",
+    "headCommit": "4f1c47c37738b3b6a95ec07c8c0e7df1453339db",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "herd-auto-prompter",
         "name": "Herd Auto Prompter",
-        "version": "0.9.84",
+        "version": "0.9.90",
         "minHerdrVersion": "0.7.0",
         "description": "Monitors every agent in the herd, auto-supplies the next prompt or response when confident, and escalates to you when not \u2014 learned from your own past decisions.",
         "platforms": [
@@ -3751,8 +3714,8 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 3
+    "starsDelta7d": 0,
+    "starsDelta30d": 2
   },
   {
     "id": 1285076358,
@@ -3836,6 +3799,61 @@
     "starsDelta30d": 5
   },
   {
+    "id": 1289443027,
+    "fullName": "termaxa/termaxa",
+    "owner": "termaxa",
+    "name": "termaxa",
+    "description": "A Rust hook that stops destructive commands like rm -rf, git reset --hard and DROP TABLE before AI coding agents run them. When one does run, it backs up the files first, so you can undo it. Works with Claude Code, Codex, Cursor, Copilot and Hermes Agent, and judges their file writes too. Not a sandbox.",
+    "url": "https://github.com/termaxa/termaxa",
+    "stars": 33,
+    "forks": 5,
+    "openIssues": 5,
+    "language": "Rust",
+    "topics": [
+      "agent-safety",
+      "ai-agents",
+      "ai-security",
+      "claude-code",
+      "claude-code-hooks",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "destructive-commands",
+      "developer-tools",
+      "git",
+      "git-safety",
+      "github-copilot",
+      "herdr-plugin",
+      "hermes-agent",
+      "llm",
+      "postgres",
+      "rust",
+      "terraform",
+      "undo"
+    ],
+    "createdAt": "2026-07-04T18:57:04Z",
+    "updatedAt": "2026-12-24T14:02:07Z",
+    "pushedAt": "2026-12-24T11:02:52Z",
+    "headCommit": "ef660d2ea55ae72c8b74a70e5d360f9533b36875",
+    "manifests": [
+      {
+        "path": "herdr-plugin/herdr-plugin.toml",
+        "id": "termaxa.gate",
+        "name": "Termaxa",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.0",
+        "description": "Run an agent under the Termaxa gate, tail its record, and see why a pane went red.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-09-25T00:01:02.756Z",
+    "starsDelta7d": 2,
+    "starsDelta30d": 4
+  },
+  {
     "id": 1288886753,
     "fullName": "Tyru5/herdr-floax",
     "owner": "Tyru5",
@@ -3874,61 +3892,6 @@
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
     "starsDelta30d": 4
-  },
-  {
-    "id": 1289443027,
-    "fullName": "termaxa/termaxa",
-    "owner": "termaxa",
-    "name": "termaxa",
-    "description": "A Rust hook that stops destructive commands like rm -rf, git reset --hard and DROP TABLE before AI coding agents run them. When one does run, it backs up the files first, so you can undo it. Works with Claude Code, Codex, Cursor, Copilot and Hermes Agent, and judges their file writes too. Not a sandbox.",
-    "url": "https://github.com/termaxa/termaxa",
-    "stars": 32,
-    "forks": 5,
-    "openIssues": 6,
-    "language": "Rust",
-    "topics": [
-      "agent-safety",
-      "ai-agents",
-      "ai-security",
-      "claude-code",
-      "claude-code-hooks",
-      "codex",
-      "coding-agents",
-      "cursor",
-      "destructive-commands",
-      "developer-tools",
-      "git",
-      "git-safety",
-      "github-copilot",
-      "herdr-plugin",
-      "hermes-agent",
-      "llm",
-      "postgres",
-      "rust",
-      "terraform",
-      "undo"
-    ],
-    "createdAt": "2026-07-04T18:57:04Z",
-    "updatedAt": "2026-12-20T13:37:39Z",
-    "pushedAt": "2026-12-23T20:45:34Z",
-    "headCommit": "a0beb7921c94a2b9220589a4d23f827d7d6d7ae2",
-    "manifests": [
-      {
-        "path": "herdr-plugin/herdr-plugin.toml",
-        "id": "termaxa.gate",
-        "name": "Termaxa",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.0",
-        "description": "Run an agent under the Termaxa gate, tail its record, and see why a pane went red.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-09-25T00:01:02.756Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 3
   },
   {
     "id": 1306542504,
@@ -3972,7 +3935,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 4
+    "starsDelta30d": 3
   },
   {
     "id": 1331078718,
@@ -4210,8 +4173,8 @@
     ],
     "createdAt": "2026-06-03T15:26:41Z",
     "updatedAt": "2026-12-05T18:25:57Z",
-    "pushedAt": "2026-12-23T16:50:21Z",
-    "headCommit": "b432086ff40fe9292eed037494aff9349dac1fe3",
+    "pushedAt": "2026-12-24T15:39:02Z",
+    "headCommit": "37716da58db56090afbf02ba68accb83530e4d76",
     "manifests": [
       {
         "path": "plugins/herdr/herdr-plugin.toml",
@@ -4250,7 +4213,7 @@
     ],
     "createdAt": "2026-03-29T22:34:31Z",
     "updatedAt": "2026-12-21T17:44:28Z",
-    "pushedAt": "2026-12-23T23:09:57Z",
+    "pushedAt": "2026-12-24T17:07:51Z",
     "headCommit": "4a08bb8a8a68fc506cd6f7b9f1ed3ce8a4437661",
     "manifests": [
       {
@@ -4267,7 +4230,7 @@
       }
     ],
     "firstSeenAt": "2026-08-25T10:31:24.584Z",
-    "starsDelta7d": 2,
+    "starsDelta7d": 0,
     "starsDelta30d": 4
   },
   {
@@ -4294,7 +4257,7 @@
     ],
     "createdAt": "2026-06-11T10:25:42Z",
     "updatedAt": "2026-12-15T10:37:28Z",
-    "pushedAt": "2026-12-17T14:23:04Z",
+    "pushedAt": "2026-12-24T14:26:42Z",
     "headCommit": "9df3fec18f1bdee2050cc223adacb72316b44d4a",
     "manifests": [
       {
@@ -4441,6 +4404,44 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1433807621,
+    "fullName": "decocms/chat",
+    "owner": "decocms",
+    "name": "chat",
+    "description": "Rooms where people and their Agents work together: chat, tasks and a shared doc. Includes a herdr plugin that keeps one Agent per room.",
+    "url": "https://github.com/decocms/chat",
+    "stars": 23,
+    "forks": 4,
+    "openIssues": 107,
+    "language": "TypeScript",
+    "topics": [
+      "claude-code",
+      "herdr-plugin",
+      "mcp"
+    ],
+    "createdAt": "2026-10-26T02:13:43Z",
+    "updatedAt": "2026-12-24T13:12:20Z",
+    "pushedAt": "2026-12-24T23:02:24Z",
+    "headCommit": "d37ba32c874984374684f7ef5ff8719b4ad2cd58",
+    "manifests": [
+      {
+        "path": "herdr-plugin/herdr-plugin.toml",
+        "id": "deco-chat",
+        "name": "deco-chat",
+        "version": "1.10.203",
+        "minHerdrVersion": "0.9.0",
+        "description": "Retired: deco.chat's runner now runs in herdr-core (deco-chat watch, or the deco.chat app). Remove this plugin: herdr plugin uninstall deco-chat",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-07T01:00:33.705Z",
+    "starsDelta7d": 6,
+    "starsDelta30d": 15
+  },
+  {
     "id": 1303419599,
     "fullName": "Tomyail/herdr-connect",
     "owner": "Tomyail",
@@ -4516,7 +4517,7 @@
       }
     ],
     "firstSeenAt": "2026-09-13T21:01:22.102Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 6
   },
   {
@@ -4794,44 +4795,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1433807621,
-    "fullName": "decocms/chat",
-    "owner": "decocms",
-    "name": "chat",
-    "description": "Rooms where people and their Agents work together: chat, tasks and a shared doc. Includes a herdr plugin that keeps one Agent per room.",
-    "url": "https://github.com/decocms/chat",
-    "stars": 21,
-    "forks": 3,
-    "openIssues": 102,
-    "language": "TypeScript",
-    "topics": [
-      "claude-code",
-      "herdr-plugin",
-      "mcp"
-    ],
-    "createdAt": "2026-10-26T02:13:43Z",
-    "updatedAt": "2026-12-23T20:56:36Z",
-    "pushedAt": "2026-12-24T01:31:21Z",
-    "headCommit": "a01bf2bbeeb8ebcbd65584a5d765be2e2a606cf0",
-    "manifests": [
-      {
-        "path": "herdr-plugin/herdr-plugin.toml",
-        "id": "deco-chat",
-        "name": "deco-chat",
-        "version": "1.10.201",
-        "minHerdrVersion": "0.9.0",
-        "description": "Retired: deco.chat's runner now runs in herdr-core (deco-chat watch, or the deco.chat app). Remove this plugin: herdr plugin uninstall deco-chat",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-07T01:00:33.705Z",
-    "starsDelta7d": 4,
-    "starsDelta30d": 13
-  },
-  {
     "id": 1390934279,
     "fullName": "afloury/wherdr",
     "owner": "afloury",
@@ -4840,7 +4803,7 @@
     "url": "https://github.com/afloury/wherdr",
     "stars": 21,
     "forks": 11,
-    "openIssues": 11,
+    "openIssues": 12,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -4854,8 +4817,8 @@
     ],
     "createdAt": "2026-09-27T14:07:17Z",
     "updatedAt": "2026-12-06T17:35:52Z",
-    "pushedAt": "2026-12-22T01:52:39Z",
-    "headCommit": "656b1fb5dfb41fd530ced5d288843de75624a1c3",
+    "pushedAt": "2026-12-24T23:32:05Z",
+    "headCommit": "24d94a5667aaf8e68e1bbcffae6b2a7648d33b83",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -4950,7 +4913,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 4
+    "starsDelta30d": 3
   },
   {
     "id": 1309969662,
@@ -5068,7 +5031,7 @@
     ],
     "firstSeenAt": "2026-08-19T08:30:43.401Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 2
+    "starsDelta30d": 0
   },
   {
     "id": 1351041224,
@@ -5388,6 +5351,86 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1402373080,
+    "fullName": "VedangP57/gitty",
+    "owner": "VedangP57",
+    "name": "gitty",
+    "description": "A blazing-fast, GitHub-Desktop-style git TUI for the terminal (Rust + Ratatui)",
+    "url": "https://github.com/VedangP57/gitty",
+    "stars": 18,
+    "forks": 1,
+    "openIssues": 0,
+    "language": "Rust",
+    "topics": [
+      "git",
+      "herdr-plugin",
+      "ratatui",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "createdAt": "2026-10-02T21:27:16Z",
+    "updatedAt": "2026-12-03T09:33:50Z",
+    "pushedAt": "2026-12-24T20:13:53Z",
+    "headCommit": "87858a8a97a7a85870e1f6749391b7651e7fc105",
+    "manifests": [
+      {
+        "path": "herdr-plugin/herdr-plugin.toml",
+        "id": "vedangp57.gitty",
+        "name": "gitty",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.3",
+        "description": "Open gitty, a terminal Git client in the style of GitHub Desktop, on the focused pane's repository.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-06T10:30:43.521Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 1
+  },
+  {
+    "id": 1340910826,
+    "fullName": "barnuri/herdr-web",
+    "owner": "barnuri",
+    "name": "herdr-web",
+    "description": "Mobile-first web UI plugin for herdr \u2014 drive your coding agents from a phone, with notifications",
+    "url": "https://github.com/barnuri/herdr-web",
+    "stars": 18,
+    "forks": 5,
+    "openIssues": 0,
+    "language": "TypeScript",
+    "topics": [
+      "herdr",
+      "herdr-plugin",
+      "pwa"
+    ],
+    "createdAt": "2026-08-20T16:32:08Z",
+    "updatedAt": "2026-11-27T06:47:42Z",
+    "pushedAt": "2026-12-24T17:25:40Z",
+    "headCommit": "c1f83d1e15b5edd08081109f9023ca82b9466186",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "barnuri.herdr-web",
+        "name": "Herdr Web",
+        "version": "0.1.1",
+        "minHerdrVersion": "0.7.0",
+        "description": "Mobile-first web UI for herdr \u2014 view and drive panes from a phone, with agent-state notifications",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-08-20T17:01:31.648Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
     "id": 1324606672,
     "fullName": "scott-the-programmer/vscode-devcontainers-herdr",
     "owner": "scott-the-programmer",
@@ -5425,86 +5468,6 @@
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
     "starsDelta30d": 2
-  },
-  {
-    "id": 1402373080,
-    "fullName": "VedangP57/gitty",
-    "owner": "VedangP57",
-    "name": "gitty",
-    "description": "A blazing-fast, GitHub-Desktop-style git TUI for the terminal (Rust + Ratatui)",
-    "url": "https://github.com/VedangP57/gitty",
-    "stars": 18,
-    "forks": 1,
-    "openIssues": 3,
-    "language": "Rust",
-    "topics": [
-      "git",
-      "herdr-plugin",
-      "ratatui",
-      "rust",
-      "terminal",
-      "tui"
-    ],
-    "createdAt": "2026-10-02T21:27:16Z",
-    "updatedAt": "2026-12-03T09:33:50Z",
-    "pushedAt": "2026-12-23T23:54:59Z",
-    "headCommit": "cf8a7428044529aedba75a4326955a80043aa533",
-    "manifests": [
-      {
-        "path": "herdr-plugin/herdr-plugin.toml",
-        "id": "vedangp57.gitty",
-        "name": "gitty",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.3",
-        "description": "Open gitty, a terminal Git client in the style of GitHub Desktop, on the focused pane's repository.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-06T10:30:43.521Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 1
-  },
-  {
-    "id": 1340910826,
-    "fullName": "barnuri/herdr-web",
-    "owner": "barnuri",
-    "name": "herdr-web",
-    "description": "Mobile-first web UI plugin for herdr \u2014 drive your coding agents from a phone, with notifications",
-    "url": "https://github.com/barnuri/herdr-web",
-    "stars": 18,
-    "forks": 5,
-    "openIssues": 1,
-    "language": "TypeScript",
-    "topics": [
-      "herdr",
-      "herdr-plugin",
-      "pwa"
-    ],
-    "createdAt": "2026-08-20T16:32:08Z",
-    "updatedAt": "2026-11-27T06:47:42Z",
-    "pushedAt": "2026-12-21T14:27:18Z",
-    "headCommit": "fb96a5e55909aded95f7f7e3c22a787db6a9f5c7",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "barnuri.herdr-web",
-        "name": "Herdr Web",
-        "version": "0.1.1",
-        "minHerdrVersion": "0.7.0",
-        "description": "Mobile-first web UI for herdr \u2014 view and drive panes from a phone, with agent-state notifications",
-        "platforms": [
-          "linux",
-          "macos",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-20T17:01:31.648Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
   },
   {
     "id": 1324317593,
@@ -5577,7 +5540,7 @@
     ],
     "firstSeenAt": "2026-11-25T03:30:33.777Z",
     "starsDelta7d": 0,
-    "starsDelta30d": null
+    "starsDelta30d": 18
   },
   {
     "id": 1336135832,
@@ -5630,7 +5593,7 @@
       }
     ],
     "firstSeenAt": "2026-10-26T09:00:29.900Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 3
   },
   {
@@ -5683,6 +5646,56 @@
     "firstSeenAt": "2026-12-22T09:30:33.044Z",
     "starsDelta7d": null,
     "starsDelta30d": null
+  },
+  {
+    "id": 1375329329,
+    "fullName": "cantona/herdr-revive",
+    "owner": "cantona",
+    "name": "herdr-revive",
+    "description": "Restore Herdr commands, layouts and exact agent sessions with preview, named workspaces and explicit recovery.",
+    "url": "https://github.com/cantona/herdr-revive",
+    "stars": 17,
+    "forks": 3,
+    "openIssues": 2,
+    "language": "Rust",
+    "topics": [
+      "herdr",
+      "herdr-mod",
+      "herdr-plugin",
+      "rust",
+      "session-handoff",
+      "session-history",
+      "session-management",
+      "session-manager",
+      "sessions",
+      "terminal",
+      "terminal-based",
+      "terminal-multiplexer",
+      "tmux-continuum",
+      "tmux-restore",
+      "tmux-resurrect"
+    ],
+    "createdAt": "2026-09-18T03:39:05Z",
+    "updatedAt": "2026-12-24T14:08:36Z",
+    "pushedAt": "2026-12-03T12:56:34Z",
+    "headCommit": "41add8f9ec3d96007ecc140feacdd547961d3aa8",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "cantona.herdr-revive",
+        "name": "herdr-revive",
+        "version": "0.3.1",
+        "minHerdrVersion": "0.9.1",
+        "description": "Save and restore sessions, reusable workspace layouts, and exact agent sessions",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-09-18T04:00:55.734Z",
+    "starsDelta7d": 2,
+    "starsDelta30d": 6
   },
   {
     "id": 1337800310,
@@ -5960,58 +5973,8 @@
       }
     ],
     "firstSeenAt": "2026-11-24T13:00:34.107Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 16
-  },
-  {
-    "id": 1375329329,
-    "fullName": "cantona/herdr-revive",
-    "owner": "cantona",
-    "name": "herdr-revive",
-    "description": "Restore Herdr commands, layouts and exact agent sessions with preview, named workspaces and explicit recovery.",
-    "url": "https://github.com/cantona/herdr-revive",
-    "stars": 16,
-    "forks": 2,
-    "openIssues": 1,
-    "language": "Rust",
-    "topics": [
-      "herdr",
-      "herdr-mod",
-      "herdr-plugin",
-      "rust",
-      "session-handoff",
-      "session-history",
-      "session-management",
-      "session-manager",
-      "sessions",
-      "terminal",
-      "terminal-based",
-      "terminal-multiplexer",
-      "tmux-continuum",
-      "tmux-restore",
-      "tmux-resurrect"
-    ],
-    "createdAt": "2026-09-18T03:39:05Z",
-    "updatedAt": "2026-12-18T22:28:10Z",
-    "pushedAt": "2026-12-03T12:56:34Z",
-    "headCommit": "41add8f9ec3d96007ecc140feacdd547961d3aa8",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "cantona.herdr-revive",
-        "name": "herdr-revive",
-        "version": "0.3.1",
-        "minHerdrVersion": "0.9.1",
-        "description": "Save and restore sessions, reusable workspace layouts, and exact agent sessions",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-09-18T04:00:55.734Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 5
+    "starsDelta7d": 0,
+    "starsDelta30d": 12
   },
   {
     "id": 1364369345,
@@ -6095,8 +6058,8 @@
       }
     ],
     "firstSeenAt": "2026-09-07T12:31:09.313Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 3
+    "starsDelta7d": 0,
+    "starsDelta30d": 2
   },
   {
     "id": 1295990330,
@@ -6244,8 +6207,8 @@
     ],
     "createdAt": "2026-07-20T11:18:57Z",
     "updatedAt": "2026-12-23T14:29:34Z",
-    "pushedAt": "2026-12-23T05:11:40Z",
-    "headCommit": "825ef327d62a3a75e6796e25c9790a9705e6f981",
+    "pushedAt": "2026-12-25T00:14:19Z",
+    "headCommit": "462d1c9af9290e53b0fbe24bd263ddc27a88c341",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -6350,7 +6313,7 @@
       }
     ],
     "firstSeenAt": "2026-09-23T11:01:18.646Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 2
   },
   {
@@ -6573,6 +6536,44 @@
     "starsDelta30d": 5
   },
   {
+    "id": 1309085740,
+    "fullName": "StructuPath/herdr-swarm",
+    "owner": "StructuPath",
+    "name": "herdr-swarm",
+    "description": "Parallel coding agents on one repo, safely: worktree-per-agent fan-out, live change visibility, and review-first harvest for Herdr",
+    "url": "https://github.com/StructuPath/herdr-swarm",
+    "stars": 14,
+    "forks": 3,
+    "openIssues": 0,
+    "language": "JavaScript",
+    "topics": [
+      "herdr",
+      "herdr-plugin",
+      "terminal"
+    ],
+    "createdAt": "2026-07-22T17:30:35Z",
+    "updatedAt": "2026-12-24T02:24:13Z",
+    "pushedAt": "2026-11-26T07:14:24Z",
+    "headCommit": "da9d609b50f8c5308a5a9f173075c4dfa4030739",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "structupath.swarm",
+        "name": "Swarm",
+        "version": "0.5.0",
+        "minHerdrVersion": "0.7.4",
+        "description": "Worktree-per-agent fan-out, per-slot change visibility, and review-first harvest for parallel coding agents",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-08-06T15:30:31.562Z",
+    "starsDelta7d": 1,
+    "starsDelta30d": 3
+  },
+  {
     "id": 1371664481,
     "fullName": "mmjang/herdr-omni",
     "owner": "mmjang",
@@ -6699,44 +6700,6 @@
     "firstSeenAt": "2026-08-29T10:31:28.302Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
-  },
-  {
-    "id": 1309085740,
-    "fullName": "StructuPath/herdr-swarm",
-    "owner": "StructuPath",
-    "name": "herdr-swarm",
-    "description": "Parallel coding agents on one repo, safely: worktree-per-agent fan-out, live change visibility, and review-first harvest for Herdr",
-    "url": "https://github.com/StructuPath/herdr-swarm",
-    "stars": 13,
-    "forks": 3,
-    "openIssues": 0,
-    "language": "JavaScript",
-    "topics": [
-      "herdr",
-      "herdr-plugin",
-      "terminal"
-    ],
-    "createdAt": "2026-07-22T17:30:35Z",
-    "updatedAt": "2026-12-04T23:22:51Z",
-    "pushedAt": "2026-11-26T07:14:24Z",
-    "headCommit": "da9d609b50f8c5308a5a9f173075c4dfa4030739",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "structupath.swarm",
-        "name": "Swarm",
-        "version": "0.5.0",
-        "minHerdrVersion": "0.7.4",
-        "description": "Worktree-per-agent fan-out, per-slot change visibility, and review-first harvest for parallel coding agents",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 2
   },
   {
     "id": 1340690409,
@@ -7150,7 +7113,7 @@
     ],
     "firstSeenAt": "2026-10-27T17:00:30.254Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 2
+    "starsDelta30d": 1
   },
   {
     "id": 1365205057,
@@ -7517,7 +7480,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 0
   },
   {
     "id": 1326799062,
@@ -8640,7 +8603,7 @@
       }
     ],
     "firstSeenAt": "2026-09-18T18:00:43.437Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -8715,7 +8678,7 @@
       }
     ],
     "firstSeenAt": "2026-10-15T21:00:17.751Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -8982,6 +8945,87 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1312867475,
+    "fullName": "mikedclarke/herdr-shepherd",
+    "owner": "mikedclarke",
+    "name": "herdr-shepherd",
+    "description": "Scheduled agent sessions for herdr: heartbeats, cron routines, and scripts, launched as visible herdr workspaces.",
+    "url": "https://github.com/mikedclarke/herdr-shepherd",
+    "stars": 8,
+    "forks": 1,
+    "openIssues": 0,
+    "language": "Go",
+    "topics": [
+      "coding-agents",
+      "cron",
+      "go",
+      "herdr",
+      "herdr-plugin",
+      "scheduler",
+      "tui"
+    ],
+    "createdAt": "2026-07-26T14:25:21Z",
+    "updatedAt": "2026-11-12T01:41:56Z",
+    "pushedAt": "2026-12-24T12:51:45Z",
+    "headCommit": "8b1f0b6c072f7567c7426c305e69c6df5b0c316b",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "mikedclarke.herdr-shepherd",
+        "name": "Shepherd",
+        "version": "0.11.3",
+        "minHerdrVersion": "0.8.0",
+        "description": "Scheduled agent sessions: heartbeats, cron routines, and scripts, launched as visible herdr sessions, one tab per run.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-08-06T15:30:31.562Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1496856349,
+    "fullName": "lawnect/sparklegit",
+    "owner": "lawnect",
+    "name": "sparklegit",
+    "description": "Fast Git & Github TUI Client ",
+    "url": "https://github.com/lawnect/sparklegit",
+    "stars": 8,
+    "forks": 2,
+    "openIssues": 0,
+    "language": "Go",
+    "topics": [
+      "git",
+      "go",
+      "herdr-plugin",
+      "tui"
+    ],
+    "createdAt": "2026-12-14T20:13:17Z",
+    "updatedAt": "2026-12-17T07:40:50Z",
+    "pushedAt": "2026-12-24T03:32:14Z",
+    "headCommit": "e3c218c6937880d81b287f675a7554dd704ee865",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "lawnect.sparklegit",
+        "name": "SparkleGit",
+        "version": "0.0.3",
+        "minHerdrVersion": "0.7.0",
+        "description": "Fast Git & GitHub TUI client with integrated AI Assistant, TrueColor syntax highlighting, and full mouse + keyboard control",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-15T09:30:33.089Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": null
+  },
+  {
     "id": 1449716014,
     "fullName": "Kvmyk/herdr-foreman",
     "owner": "Kvmyk",
@@ -9025,47 +9069,8 @@
       }
     ],
     "firstSeenAt": "2026-11-07T21:00:33.787Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 3
-  },
-  {
-    "id": 1496856349,
-    "fullName": "lawnect/sparklegit",
-    "owner": "lawnect",
-    "name": "sparklegit",
-    "description": "Fast Git & Github TUI Client ",
-    "url": "https://github.com/lawnect/sparklegit",
-    "stars": 8,
-    "forks": 2,
-    "openIssues": 0,
-    "language": "Go",
-    "topics": [
-      "git",
-      "go",
-      "herdr-plugin",
-      "tui"
-    ],
-    "createdAt": "2026-12-14T20:13:17Z",
-    "updatedAt": "2026-12-17T07:40:50Z",
-    "pushedAt": "2026-12-23T12:19:45Z",
-    "headCommit": "96d6e13b2deeafe82eb1cb71b55e2770e7d89a19",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "lawnect.sparklegit",
-        "name": "SparkleGit",
-        "version": "0.0.3",
-        "minHerdrVersion": "0.7.0",
-        "description": "Fast Git & GitHub TUI client with integrated AI Assistant, TrueColor syntax highlighting, and full mouse + keyboard control",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-15T09:30:33.089Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": null
   },
   {
     "id": 1369634596,
@@ -9105,7 +9110,7 @@
       }
     ],
     "firstSeenAt": "2026-09-14T09:31:17.416Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -9150,7 +9155,7 @@
       }
     ],
     "firstSeenAt": "2026-10-06T18:00:46.425Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 2
   },
   {
@@ -9182,48 +9187,6 @@
         "platforms": [
           "macos",
           "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1312867475,
-    "fullName": "mikedclarke/herdr-shepherd",
-    "owner": "mikedclarke",
-    "name": "herdr-shepherd",
-    "description": "Scheduled agent sessions for herdr: heartbeats, cron routines, and scripts, launched as visible herdr workspaces.",
-    "url": "https://github.com/mikedclarke/herdr-shepherd",
-    "stars": 8,
-    "forks": 1,
-    "openIssues": 0,
-    "language": "Go",
-    "topics": [
-      "coding-agents",
-      "cron",
-      "go",
-      "herdr",
-      "herdr-plugin",
-      "scheduler",
-      "tui"
-    ],
-    "createdAt": "2026-07-26T14:25:21Z",
-    "updatedAt": "2026-11-12T01:41:56Z",
-    "pushedAt": "2026-11-30T10:17:32Z",
-    "headCommit": "9a0ff7bea732b3c979cac22a99a585e6ae087215",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "mikedclarke.herdr-shepherd",
-        "name": "Shepherd",
-        "version": "0.11.2",
-        "minHerdrVersion": "0.8.0",
-        "description": "Scheduled agent sessions: heartbeats, cron routines, and scripts, launched as visible herdr sessions, one tab per run.",
-        "platforms": [
-          "linux",
-          "macos"
         ]
       }
     ],
@@ -10204,6 +10167,42 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1402758470,
+    "fullName": "alepar/herdr-threads",
+    "owner": "alepar",
+    "name": "herdr-threads",
+    "description": "durable group threads (aka message inbox) for your agents, cross-harness and cross-machine",
+    "url": "https://github.com/alepar/herdr-threads",
+    "stars": 7,
+    "forks": 3,
+    "openIssues": 3,
+    "language": "Rust",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-10-03T06:23:26Z",
+    "updatedAt": "2026-12-09T01:30:02Z",
+    "pushedAt": "2026-12-25T02:01:19Z",
+    "headCommit": "dae0a1f34c4313c14a3e77f10bb2ccbebd707d23",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-threads",
+        "name": "Threads",
+        "version": "4.2.1",
+        "minHerdrVersion": "0.9.1",
+        "description": "Persistent threads and explicit message receipts for Herdr agents",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-19T01:30:54.757Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 1
+  },
+  {
     "id": 1296868434,
     "fullName": "CiroFeliu/Taxilane",
     "owner": "CiroFeliu",
@@ -10212,7 +10211,7 @@
     "url": "https://github.com/CiroFeliu/Taxilane",
     "stars": 7,
     "forks": 0,
-    "openIssues": 24,
+    "openIssues": 31,
     "language": "Kotlin",
     "topics": [
       "ai-agents",
@@ -10235,8 +10234,8 @@
     ],
     "createdAt": "2026-07-10T20:09:51Z",
     "updatedAt": "2026-12-06T11:07:55Z",
-    "pushedAt": "2026-12-24T01:06:08Z",
-    "headCommit": "c1d008787b872f9873a865e613d0de3ddc6f8bd3",
+    "pushedAt": "2026-12-24T19:02:18Z",
+    "headCommit": "a2bc9c0ac6c3e4516fc97df86d41a43b67b93b61",
     "manifests": [
       {
         "path": "integrations/herdr/herdr-plugin.toml",
@@ -10301,42 +10300,6 @@
       }
     ],
     "firstSeenAt": "2026-09-16T17:30:44.698Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 1
-  },
-  {
-    "id": 1402758470,
-    "fullName": "alepar/herdr-threads",
-    "owner": "alepar",
-    "name": "herdr-threads",
-    "description": "durable group threads (aka message inbox) for your agents, cross-harness and cross-machine",
-    "url": "https://github.com/alepar/herdr-threads",
-    "stars": 7,
-    "forks": 3,
-    "openIssues": 3,
-    "language": "Rust",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-10-03T06:23:26Z",
-    "updatedAt": "2026-12-09T01:30:02Z",
-    "pushedAt": "2026-12-23T14:10:21Z",
-    "headCommit": "6ae1638d0d9798eb9fc430ac71d83ba94fdfa476",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-threads",
-        "name": "Threads",
-        "version": "4.2.0",
-        "minHerdrVersion": "0.9.1",
-        "description": "Persistent threads and explicit message receipts for Herdr agents",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-19T01:30:54.757Z",
     "starsDelta7d": 0,
     "starsDelta30d": 1
   },
@@ -10646,6 +10609,43 @@
     "firstSeenAt": "2026-08-31T11:31:45.736Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
+  },
+  {
+    "id": 1344005752,
+    "fullName": "rcosteira79/herdr-account-switch",
+    "owner": "rcosteira79",
+    "name": "herdr-account-switch",
+    "description": "Hot-swap Claude Code / Codex logins without re-authenticating. Overlay picker, cycle-to-next keybinding, and a per-pane account badge ($acct).",
+    "url": "https://github.com/rcosteira79/herdr-account-switch",
+    "stars": 7,
+    "forks": 2,
+    "openIssues": 1,
+    "language": "Python",
+    "topics": [
+      "herdr",
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-08-23T16:59:09Z",
+    "updatedAt": "2026-12-24T06:09:57Z",
+    "pushedAt": "2026-10-28T22:36:51Z",
+    "headCommit": "71ed31153fee247d6ed1def0709f64712c26ad7a",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "rcosteira.account-switch",
+        "name": "Account Switch",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.8.0",
+        "description": "Hot-swap Claude Code / Codex logins without re-authenticating. Overlay picker, cycle-to-next keybinding, and a per-pane account badge ($acct).",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-08-23T17:01:24.884Z",
+    "starsDelta7d": 1,
+    "starsDelta30d": 1
   },
   {
     "id": 1399655533,
@@ -11354,6 +11354,47 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1466910751,
+    "fullName": "selimdizer/lonca",
+    "owner": "selimdizer",
+    "name": "lonca",
+    "description": "A guild for your coding agents: one lead plans and inspects, lanes build in their own worktrees, nothing merges without review, verification, security and your word.",
+    "url": "https://github.com/selimdizer/lonca",
+    "stars": 6,
+    "forks": 0,
+    "openIssues": 6,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-11-21T20:01:53Z",
+    "updatedAt": "2026-11-26T21:18:12Z",
+    "pushedAt": "2026-12-25T02:09:57Z",
+    "headCommit": "d7c01d4023c7cd09c6844b1a01a3d93024ccbac1",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "lonca",
+        "name": "Lonca",
+        "version": "0.9.4",
+        "minHerdrVersion": "0.9.5",
+        "description": "A guild for coding agents: a lead plans and checks, lanes do the work in their own worktrees, nothing merges without review, verification, security and your word",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-21T20:30:33.669Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 1
+  },
+  {
     "id": 1386703046,
     "fullName": "civitaspo/herdr-linear-agent",
     "owner": "civitaspo",
@@ -11370,7 +11411,7 @@
     ],
     "createdAt": "2026-09-25T03:48:08Z",
     "updatedAt": "2026-11-23T01:56:14Z",
-    "pushedAt": "2026-12-23T21:43:21Z",
+    "pushedAt": "2026-12-24T23:32:14Z",
     "headCommit": "8d7d4bf5e7a9bd2e15c86e342fbb3d8aae0a4a9d",
     "manifests": [
       {
@@ -11391,47 +11432,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1466910751,
-    "fullName": "selimdizer/lonca",
-    "owner": "selimdizer",
-    "name": "lonca",
-    "description": "A guild for your coding agents: one lead plans and inspects, lanes build in their own worktrees, nothing merges without review, verification, security and your word.",
-    "url": "https://github.com/selimdizer/lonca",
-    "stars": 6,
-    "forks": 0,
-    "openIssues": 2,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "developer-tools",
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-11-21T20:01:53Z",
-    "updatedAt": "2026-11-26T21:18:12Z",
-    "pushedAt": "2026-12-23T16:20:10Z",
-    "headCommit": "ed2d8c992304598f3fbcb628f10f275fab066026",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "lonca",
-        "name": "Lonca",
-        "version": "0.9.3",
-        "minHerdrVersion": "0.9.5",
-        "description": "A guild for coding agents: a lead plans and checks, lanes do the work in their own worktrees, nothing merges without review, verification, security and your word",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-21T20:30:33.669Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 1
-  },
-  {
     "id": 1301187471,
     "fullName": "cyberuni/cyber-mux",
     "owner": "cyberuni",
@@ -11447,7 +11447,7 @@
     ],
     "createdAt": "2026-07-15T04:15:06Z",
     "updatedAt": "2026-12-14T09:12:08Z",
-    "pushedAt": "2026-12-23T09:54:03Z",
+    "pushedAt": "2026-12-24T10:14:47Z",
     "headCommit": "3966db04817ba3e7f801bc5093151cc763ee8a14",
     "manifests": [
       {
@@ -11585,7 +11585,7 @@
       }
     ],
     "firstSeenAt": "2026-11-15T19:00:33.643Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 5
   },
   {
@@ -12014,43 +12014,6 @@
     "firstSeenAt": "2026-10-28T13:00:29.554Z",
     "starsDelta7d": 0,
     "starsDelta30d": 5
-  },
-  {
-    "id": 1344005752,
-    "fullName": "rcosteira79/herdr-account-switch",
-    "owner": "rcosteira79",
-    "name": "herdr-account-switch",
-    "description": "Hot-swap Claude Code / Codex logins without re-authenticating. Overlay picker, cycle-to-next keybinding, and a per-pane account badge ($acct).",
-    "url": "https://github.com/rcosteira79/herdr-account-switch",
-    "stars": 6,
-    "forks": 2,
-    "openIssues": 1,
-    "language": "Python",
-    "topics": [
-      "herdr",
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-08-23T16:59:09Z",
-    "updatedAt": "2026-11-17T02:45:14Z",
-    "pushedAt": "2026-10-28T22:36:51Z",
-    "headCommit": "71ed31153fee247d6ed1def0709f64712c26ad7a",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "rcosteira.account-switch",
-        "name": "Account Switch",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.8.0",
-        "description": "Hot-swap Claude Code / Codex logins without re-authenticating. Overlay picker, cycle-to-next keybinding, and a per-pane account badge ($acct).",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-23T17:01:24.884Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
   },
   {
     "id": 1394932374,
@@ -13048,8 +13011,8 @@
     ],
     "createdAt": "2026-08-10T18:25:58Z",
     "updatedAt": "2026-11-09T18:15:24Z",
-    "pushedAt": "2026-12-23T23:34:52Z",
-    "headCommit": "ec34eed2d846ff24da71cb5d73b4ee786164074d",
+    "pushedAt": "2026-12-25T00:16:42Z",
+    "headCommit": "113faf63a76a73c05f48a4cf4ca1f108d9931864",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
@@ -13400,7 +13363,7 @@
       }
     ],
     "firstSeenAt": "2026-10-02T18:00:33.203Z",
-    "starsDelta7d": 2,
+    "starsDelta7d": 1,
     "starsDelta30d": 3
   },
   {
@@ -13595,7 +13558,7 @@
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 0
   },
   {
     "id": 1460851915,
@@ -15286,8 +15249,102 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
+  },
+  {
+    "id": 1399668632,
+    "fullName": "Mako-L/account-capacity-dock",
+    "owner": "Mako-L",
+    "name": "account-capacity-dock",
+    "description": "Quota rings for every Claude, Codex and Cursor account: a desktop dock, a terminal app and a Herdr widget.",
+    "url": "https://github.com/Mako-L/account-capacity-dock",
+    "stars": 4,
+    "forks": 1,
+    "openIssues": 1,
+    "language": "Python",
+    "topics": [
+      "claude",
+      "cliproxyapi",
+      "codex",
+      "cursor",
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-10-01T09:38:15Z",
+    "updatedAt": "2026-10-29T03:41:06Z",
+    "pushedAt": "2026-12-25T00:35:35Z",
+    "headCommit": "aff05987f2966a0c63a49a653f63eae8f93c3111",
+    "manifests": [
+      {
+        "path": "herdr-plugin/herdr-plugin.toml",
+        "id": "mako-capacity",
+        "name": "Mako Capacity",
+        "version": "1.0.0",
+        "minHerdrVersion": "0.8.0",
+        "description": "Percent used for every Claude, Codex and Cursor account, and your live agents with their steps, docked beside your panes.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-23T00:00:04.070Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1403170912,
+    "fullName": "zhuravel/magnum",
+    "owner": "zhuravel",
+    "name": "magnum",
+    "description": "Your AI coding agents as a pull-request review team: Claude Code, Codex and others review each push in herdr panes, a judge proves every finding, one GitHub review gets posted.",
+    "url": "https://github.com/zhuravel/magnum",
+    "stars": 4,
+    "forks": 0,
+    "openIssues": 5,
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "ai-code-review",
+      "bubbletea",
+      "claude-code",
+      "cli",
+      "code-review",
+      "code-review-assistant",
+      "code-review-automation",
+      "codex",
+      "developer-tools",
+      "github",
+      "github-app",
+      "golang",
+      "herdr",
+      "herdr-plugin",
+      "herdr-plugins",
+      "llm",
+      "macos",
+      "pull-requests",
+      "tui"
+    ],
+    "createdAt": "2026-10-03T12:58:01Z",
+    "updatedAt": "2026-11-12T08:36:01Z",
+    "pushedAt": "2026-12-24T22:52:38Z",
+    "headCommit": "f3094d975855786610a6193c72109cc5fe746b90",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "zhuravel.magnum",
+        "name": "Magnum",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.3",
+        "description": "Automated GitHub PR reviews in Codex and Claude panes, with a folder/PR/database registry",
+        "platforms": [
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-04T21:00:27.709Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
   },
   {
     "id": 978047438,
@@ -15298,7 +15355,7 @@
     "url": "https://github.com/Desearch-ai/mcp-desearch",
     "stars": 4,
     "forks": 1,
-    "openIssues": 8,
+    "openIssues": 10,
     "language": "JavaScript",
     "topics": [
       "gemini-cli-extension",
@@ -15306,7 +15363,7 @@
     ],
     "createdAt": "2025-05-05T11:45:33Z",
     "updatedAt": "2026-12-23T22:03:18Z",
-    "pushedAt": "2026-12-23T22:11:17Z",
+    "pushedAt": "2026-12-24T11:51:08Z",
     "headCommit": "7ae4020e5f1d4b304aca03b2d391648f3144751b",
     "manifests": [
       {
@@ -15325,6 +15382,51 @@
     ],
     "firstSeenAt": "2026-11-14T21:00:33.539Z",
     "starsDelta7d": 1,
+    "starsDelta30d": 3
+  },
+  {
+    "id": 1455804148,
+    "fullName": "jbutton/herdr-projects",
+    "owner": "jbutton",
+    "name": "herdr-projects",
+    "description": "A software factory you can steer: coding agents work tasks in their own worktrees, a second agent reviews, you approve the merge. A Herdr plugin.",
+    "url": "https://github.com/jbutton/herdr-projects",
+    "stars": 4,
+    "forks": 1,
+    "openIssues": 0,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "git-worktree",
+      "herdr",
+      "herdr-plugin",
+      "rust",
+      "software-factory",
+      "tui"
+    ],
+    "createdAt": "2026-11-12T20:36:42Z",
+    "updatedAt": "2026-12-16T08:50:45Z",
+    "pushedAt": "2026-12-24T10:00:16Z",
+    "headCommit": "db5e921694ea743ee7bab9306feeb9dadcce15f2",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-projects",
+        "name": "Projects",
+        "version": "1.2.27",
+        "minHerdrVersion": "0.9.3",
+        "description": "A work board: one list of tasks, each delegated one an ordinary herdr agent in its own space",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-13T00:30:33.619Z",
+    "starsDelta7d": 0,
     "starsDelta30d": 3
   },
   {
@@ -15365,105 +15467,6 @@
     "firstSeenAt": "2026-10-17T23:00:54.922Z",
     "starsDelta7d": 0,
     "starsDelta30d": 4
-  },
-  {
-    "id": 1403170912,
-    "fullName": "zhuravel/magnum",
-    "owner": "zhuravel",
-    "name": "magnum",
-    "description": "Your AI coding agents as a pull-request review team: Claude Code, Codex and others review each push in herdr panes, a judge proves every finding, one GitHub review gets posted.",
-    "url": "https://github.com/zhuravel/magnum",
-    "stars": 4,
-    "forks": 0,
-    "openIssues": 5,
-    "language": "Go",
-    "topics": [
-      "ai-agents",
-      "ai-code-review",
-      "bubbletea",
-      "claude-code",
-      "cli",
-      "code-review",
-      "code-review-assistant",
-      "code-review-automation",
-      "codex",
-      "developer-tools",
-      "github",
-      "github-app",
-      "golang",
-      "herdr",
-      "herdr-plugin",
-      "herdr-plugins",
-      "llm",
-      "macos",
-      "pull-requests",
-      "tui"
-    ],
-    "createdAt": "2026-10-03T12:58:01Z",
-    "updatedAt": "2026-11-12T08:36:01Z",
-    "pushedAt": "2026-12-23T11:53:18Z",
-    "headCommit": "39b65f4d1d9c55ddb0c04ede7ea521fbc564e690",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "zhuravel.magnum",
-        "name": "Magnum",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.3",
-        "description": "Automated GitHub PR reviews in Codex and Claude panes, with a folder/PR/database registry",
-        "platforms": [
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-04T21:00:27.709Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1455804148,
-    "fullName": "jbutton/herdr-projects",
-    "owner": "jbutton",
-    "name": "herdr-projects",
-    "description": "A software factory you can steer: coding agents work tasks in their own worktrees, a second agent reviews, you approve the merge. A Herdr plugin.",
-    "url": "https://github.com/jbutton/herdr-projects",
-    "stars": 4,
-    "forks": 1,
-    "openIssues": 0,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "git-worktree",
-      "herdr",
-      "herdr-plugin",
-      "rust",
-      "software-factory",
-      "tui"
-    ],
-    "createdAt": "2026-11-12T20:36:42Z",
-    "updatedAt": "2026-12-16T08:50:45Z",
-    "pushedAt": "2026-12-23T09:32:45Z",
-    "headCommit": "9cd528dfc6141b5042c6828d75adc1af8c6bb305",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-projects",
-        "name": "Projects",
-        "version": "1.2.27",
-        "minHerdrVersion": "0.9.3",
-        "description": "A work board: one list of tasks, each delegated one an ordinary herdr agent in its own space",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-13T00:30:33.619Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 3
   },
   {
     "id": 1404158809,
@@ -15550,7 +15553,7 @@
     ],
     "firstSeenAt": "2026-11-15T07:30:33.517Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 0
   },
   {
     "id": 1405724952,
@@ -15595,7 +15598,7 @@
       }
     ],
     "firstSeenAt": "2026-10-05T17:00:29.125Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -15951,46 +15954,6 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1399668632,
-    "fullName": "Mako-L/account-capacity-dock",
-    "owner": "Mako-L",
-    "name": "account-capacity-dock",
-    "description": "Quota rings for every Claude, Codex and Cursor account: a desktop dock, a terminal app and a Herdr widget.",
-    "url": "https://github.com/Mako-L/account-capacity-dock",
-    "stars": 4,
-    "forks": 1,
-    "openIssues": 3,
-    "language": "Python",
-    "topics": [
-      "claude",
-      "cliproxyapi",
-      "codex",
-      "cursor",
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-10-01T09:38:15Z",
-    "updatedAt": "2026-10-29T03:41:06Z",
-    "pushedAt": "2026-12-07T12:43:36Z",
-    "headCommit": "41714dc5af335f6937eb8626d4565c9ca594be88",
-    "manifests": [
-      {
-        "path": "herdr-plugin/herdr-plugin.toml",
-        "id": "mako-capacity",
-        "name": "Mako Capacity",
-        "version": "1.0.0",
-        "minHerdrVersion": "0.8.0",
-        "description": "Percent used for every Claude, Codex and Cursor account, and your live agents with their steps, docked beside your panes.",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-23T00:00:04.070Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -17455,6 +17418,42 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1349992332,
+    "fullName": "MatheusBBarni/herdr-tasks",
+    "owner": "MatheusBBarni",
+    "name": "herdr-tasks",
+    "description": "Kanban task runner for Herdr: OpenTUI board plus htasks CLI",
+    "url": "https://github.com/MatheusBBarni/herdr-tasks",
+    "stars": 4,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "TypeScript",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-08-28T20:04:08Z",
+    "updatedAt": "2026-12-24T13:51:31Z",
+    "pushedAt": "2026-09-11T17:43:45Z",
+    "headCommit": "0332f459ce6cd4f6aeb67bf19791bb65bed4ebc4",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "htasks",
+        "name": "htasks",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.8.2",
+        "description": "Kanban for Herdr: markdown tasks, OpenTUI board, htasks CLI.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-09-09T14:31:42.823Z",
+    "starsDelta7d": 1,
+    "starsDelta30d": 1
+  },
+  {
     "id": 1301224170,
     "fullName": "martin-ro/herdr-next-agent",
     "owner": "martin-ro",
@@ -18759,6 +18758,47 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1406203987,
+    "fullName": "sriharirao92/vscode-herdr-cockpit",
+    "owner": "sriharirao92",
+    "name": "vscode-herdr-cockpit",
+    "description": "Herdr Cockpit: your Herdr agents and spaces in one VS Code window, with files, git and every extension next to them, plus Claude Code, Codex and Kiro usage.",
+    "url": "https://github.com/sriharirao92/vscode-herdr-cockpit",
+    "stars": 3,
+    "forks": 4,
+    "openIssues": 8,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "herdr",
+      "herdr-plugin",
+      "vscode-extension"
+    ],
+    "createdAt": "2026-10-05T18:12:57Z",
+    "updatedAt": "2026-12-13T05:30:28Z",
+    "pushedAt": "2026-12-24T23:33:39Z",
+    "headCommit": "be14d6c52d290b223b8527d2ad00e96d55b6171d",
+    "manifests": [
+      {
+        "path": "plugin/herdr-plugin.toml",
+        "id": "sriharirao.vscode-herdr-cockpit",
+        "name": "Herdr Cockpit for VS Code",
+        "version": "0.2.1",
+        "minHerdrVersion": "0.9.1",
+        "description": "Work on your Herdr spaces in one VS Code window (or Cursor, Kiro, Positron) with the Herdr Cockpit extension: files, git review, diffs and every editor extension next to your agents, plus Claude Code, Codex and Kiro usage. Opens the space or pane you're on, and selected file:line paths.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-08T18:00:34.416Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 2
+  },
+  {
     "id": 1165671599,
     "fullName": "VilfredSikker/easy-review",
     "owner": "VilfredSikker",
@@ -18767,7 +18807,7 @@
     "url": "https://github.com/VilfredSikker/easy-review",
     "stars": 3,
     "forks": 0,
-    "openIssues": 60,
+    "openIssues": 63,
     "language": "Rust",
     "topics": [
       "ai-code-review",
@@ -18791,7 +18831,7 @@
     ],
     "createdAt": "2026-02-24T12:21:52Z",
     "updatedAt": "2026-11-10T13:47:38Z",
-    "pushedAt": "2026-12-23T16:51:38Z",
+    "pushedAt": "2026-12-24T21:57:59Z",
     "headCommit": "ed7ed8150dbadde7c4c971cb4d051bdd3be19181",
     "manifests": [
       {
@@ -18809,6 +18849,42 @@
       }
     ],
     "firstSeenAt": "2026-08-24T08:01:28.237Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1333747892,
+    "fullName": "kiitosu/herdr-jira-board",
+    "owner": "kiitosu",
+    "name": "herdr-jira-board",
+    "description": "Jira kanban board inside herdr with Claude Code session launcher",
+    "url": "https://github.com/kiitosu/herdr-jira-board",
+    "stars": 3,
+    "forks": 2,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-08-14T03:22:55Z",
+    "updatedAt": "2026-11-12T10:18:54Z",
+    "pushedAt": "2026-12-24T07:39:20Z",
+    "headCommit": "79911bd090db4ada46a5a7b86ac9a12bd0ae283f",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "jira-board",
+        "name": "jira-board",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.7.5",
+        "description": "Jira kanban board with Claude session launcher and live agent status",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-08-14T03:30:41.344Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -18978,42 +19054,6 @@
       }
     ],
     "firstSeenAt": "2026-09-14T03:30:47.597Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1333747892,
-    "fullName": "kiitosu/herdr-jira-board",
-    "owner": "kiitosu",
-    "name": "herdr-jira-board",
-    "description": "Jira kanban board inside herdr with Claude Code session launcher",
-    "url": "https://github.com/kiitosu/herdr-jira-board",
-    "stars": 3,
-    "forks": 2,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-08-14T03:22:55Z",
-    "updatedAt": "2026-11-12T10:18:54Z",
-    "pushedAt": "2026-12-22T13:12:14Z",
-    "headCommit": "81c4357d80b2670428fb331f2600632110ff6353",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "jira-board",
-        "name": "jira-board",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.7.5",
-        "description": "Jira kanban board with Claude session launcher and live agent status",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-14T03:30:41.344Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -19269,7 +19309,7 @@
       }
     ],
     "firstSeenAt": "2026-12-18T22:00:33.075Z",
-    "starsDelta7d": null,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -20816,47 +20856,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1406203987,
-    "fullName": "sriharirao92/vscode-herdr-cockpit",
-    "owner": "sriharirao92",
-    "name": "vscode-herdr-cockpit",
-    "description": "Herdr Cockpit: your Herdr agents and spaces in one VS Code window, with files, git and every extension next to them, plus Claude Code, Codex and Kiro usage.",
-    "url": "https://github.com/sriharirao92/vscode-herdr-cockpit",
-    "stars": 3,
-    "forks": 4,
-    "openIssues": 7,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "herdr",
-      "herdr-plugin",
-      "vscode-extension"
-    ],
-    "createdAt": "2026-10-05T18:12:57Z",
-    "updatedAt": "2026-12-13T05:30:28Z",
-    "pushedAt": "2026-10-19T19:48:48Z",
-    "headCommit": "be14d6c52d290b223b8527d2ad00e96d55b6171d",
-    "manifests": [
-      {
-        "path": "plugin/herdr-plugin.toml",
-        "id": "sriharirao.vscode-herdr-cockpit",
-        "name": "Herdr Cockpit for VS Code",
-        "version": "0.2.1",
-        "minHerdrVersion": "0.9.1",
-        "description": "Work on your Herdr spaces in one VS Code window (or Cursor, Kiro, Positron) with the Herdr Cockpit extension: files, git review, diffs and every editor extension next to your agents, plus Claude Code, Codex and Kiro usage. Opens the space or pane you're on, and selected file:line paths.",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-08T18:00:34.416Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 2
-  },
-  {
     "id": 1319918159,
     "fullName": "joshka0/herdr-watcher",
     "owner": "joshka0",
@@ -22053,42 +22052,6 @@
     "starsDelta30d": 1
   },
   {
-    "id": 1349992332,
-    "fullName": "MatheusBBarni/herdr-tasks",
-    "owner": "MatheusBBarni",
-    "name": "herdr-tasks",
-    "description": "Kanban task runner for Herdr: OpenTUI board plus htasks CLI",
-    "url": "https://github.com/MatheusBBarni/herdr-tasks",
-    "stars": 3,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "TypeScript",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-08-28T20:04:08Z",
-    "updatedAt": "2026-10-22T17:06:50Z",
-    "pushedAt": "2026-09-11T17:43:45Z",
-    "headCommit": "0332f459ce6cd4f6aeb67bf19791bb65bed4ebc4",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "htasks",
-        "name": "htasks",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.8.2",
-        "description": "Kanban for Herdr: markdown tasks, OpenTUI board, htasks CLI.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-09-09T14:31:42.823Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
     "id": 1362800080,
     "fullName": "upstash/herdr-upstash-box",
     "owner": "upstash",
@@ -22466,7 +22429,7 @@
     ],
     "firstSeenAt": "2026-08-21T08:31:24.568Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 0
   },
   {
     "id": 1344350951,
@@ -23906,7 +23869,7 @@
       }
     ],
     "firstSeenAt": "2026-08-06T15:30:31.562Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -23983,41 +23946,45 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1367718568,
-    "fullName": "fveracoechea/operator",
-    "owner": "fveracoechea",
-    "name": "operator",
-    "description": "Operator: skills and CLI tooling for orchestrating coding-agent crews (OpenCode, Claude Code) via Herdr",
-    "url": "https://github.com/fveracoechea/operator",
+    "id": 1342249584,
+    "fullName": "guidodinello/herdr-routines",
+    "owner": "guidodinello",
+    "name": "herdr-routines",
+    "description": "Cron-style scheduler for Herdr: a systemd timer that spawns panes and sends one prompt to Claude Code or OpenCode, unattended.",
+    "url": "https://github.com/guidodinello/herdr-routines",
     "stars": 2,
     "forks": 0,
-    "openIssues": 0,
-    "language": "TypeScript",
+    "openIssues": 2,
+    "language": "Python",
     "topics": [
-      "coding-agents",
-      "herdr-plugin"
+      "claude-code",
+      "cron",
+      "herdr-plugin",
+      "opencode",
+      "scheduler",
+      "systemd"
     ],
-    "createdAt": "2026-09-12T21:46:30Z",
-    "updatedAt": "2026-12-18T02:16:04Z",
-    "pushedAt": "2026-12-24T01:08:14Z",
-    "headCommit": "cf71008f2826a82c7bbaef701c426eae5b304e88",
+    "createdAt": "2026-08-21T21:51:07Z",
+    "updatedAt": "2026-11-17T02:21:32Z",
+    "pushedAt": "2026-12-25T00:44:59Z",
+    "headCommit": "1e05e35755556c0dcd592ef25e0479c88ba2d969",
     "manifests": [
       {
-        "path": "src/modules/herdr-plugin/herdr-plugin.toml",
-        "id": "operator",
-        "name": "Operator",
-        "version": "2.0.0",
-        "minHerdrVersion": "0.9.1",
-        "description": "Copy env files into a new worktree and install its dependencies",
+        "path": "herdr-plugin.toml",
+        "id": "herdr-routines",
+        "name": "herdr-routines",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.7.0",
+        "description": "Trigger herdr-routines jobs and status from inside Herdr",
         "platforms": [
           "linux",
           "macos"
         ]
       }
     ],
-    "firstSeenAt": "2026-09-27T15:30:56.565Z",
-    "starsDelta7d": 1,
-    "starsDelta30d": 1
+    "firstSeenAt": "2026-08-25T05:01:25.042Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
   },
   {
     "id": 1461312668,
@@ -24054,14 +24021,14 @@
     ],
     "createdAt": "2026-11-17T11:26:03Z",
     "updatedAt": "2026-12-09T08:40:14Z",
-    "pushedAt": "2026-12-24T01:03:56Z",
-    "headCommit": "32220aa5af14c80b2d5c48307329105c920bc422",
+    "pushedAt": "2026-12-24T22:32:38Z",
+    "headCommit": "026800fee26801979f98c9de86c1626f6c995d70",
     "manifests": [
       {
         "path": "herdr-plugin.toml",
         "id": "kyongsik-yoon.agent-world",
         "name": "Agent World",
-        "version": "0.8.22",
+        "version": "0.10.4",
         "minHerdrVersion": "0.9.5",
         "description": "A 3D village for your coding agents: see who is working, done or waiting on you, talk to them, answer prompts and build new workspaces from the browser.",
         "platforms": [
@@ -24073,6 +24040,220 @@
     "firstSeenAt": "2026-11-17T11:30:34.099Z",
     "starsDelta7d": 0,
     "starsDelta30d": 1
+  },
+  {
+    "id": 1456166268,
+    "fullName": "jzhao234/herdr-telegram",
+    "owner": "jzhao234",
+    "name": "herdr-telegram",
+    "description": "Modular two-way Telegram bridge and Tailscale mobile preview toolkit for Herdr terminal coding agents",
+    "url": "https://github.com/jzhao234/herdr-telegram",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 1,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "gemini",
+      "herdr",
+      "herdr-plugin",
+      "tailscale",
+      "telegram",
+      "telegram-bot",
+      "terminal",
+      "whisper"
+    ],
+    "createdAt": "2026-11-13T04:53:24Z",
+    "updatedAt": "2026-11-17T15:23:26Z",
+    "pushedAt": "2026-12-24T22:14:17Z",
+    "headCommit": "7450c88b875acf99b0187717b8588c32fffe4a6d",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "jzhao234.herdr-telegram",
+        "name": "Herdr Telegram Bridge",
+        "version": "0.3.0",
+        "minHerdrVersion": "0.8.0",
+        "description": "Two-way Telegram bridge and Tailscale mobile preview toolkit for Herdr agents: turn digests, tap-to-approve buttons, contextual swipe-replies, screenshots, and optional offline Whisper voice notes.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-17T06:00:33.590Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1497683924,
+    "fullName": "Neeeek/seamdiff",
+    "owner": "Neeeek",
+    "name": "seamdiff",
+    "description": "Side-by-side git diff for herdr and Claude Code: a file tree and two editors joined by curved bands, no filler lines",
+    "url": "https://github.com/Neeeek/seamdiff",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 2,
+    "language": "Rust",
+    "topics": [
+      "claude-code",
+      "code-review",
+      "diff",
+      "git",
+      "herdr",
+      "herdr-plugin",
+      "rust",
+      "tui"
+    ],
+    "createdAt": "2026-12-15T11:26:39Z",
+    "updatedAt": "2026-12-17T13:26:04Z",
+    "pushedAt": "2026-12-24T20:41:53Z",
+    "headCommit": "9bde1e884b882bb0d1a2f7585ab015018449ba30",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "seamdiff",
+        "name": "SeamDiff",
+        "version": "0.10.0",
+        "minHerdrVersion": "0.9.0",
+        "description": "Side-by-side git diff: a file tree and two editors joined by curved bands, no filler lines",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-15T11:30:33.048Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1367718568,
+    "fullName": "fveracoechea/operator",
+    "owner": "fveracoechea",
+    "name": "operator",
+    "description": "Operator: skills and CLI tooling for orchestrating coding-agent crews (OpenCode, Claude Code) via Herdr",
+    "url": "https://github.com/fveracoechea/operator",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "TypeScript",
+    "topics": [
+      "coding-agents",
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-09-12T21:46:30Z",
+    "updatedAt": "2026-12-18T02:16:04Z",
+    "pushedAt": "2026-12-24T03:43:18Z",
+    "headCommit": "5757019cdcc3a3aa7deaac244113b211572ee4a4",
+    "manifests": [
+      {
+        "path": "src/modules/herdr-plugin/herdr-plugin.toml",
+        "id": "operator",
+        "name": "Operator",
+        "version": "2.0.0",
+        "minHerdrVersion": "0.9.1",
+        "description": "Copy env files into a new worktree and install its dependencies",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-09-27T15:30:56.565Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 1
+  },
+  {
+    "id": 1487243252,
+    "fullName": "sbouchardet/pr-herdr",
+    "owner": "sbouchardet",
+    "name": "pr-herdr",
+    "description": "herdr plugin that watches your GitHub PRs and notifies or prompts the pane tracking each one",
+    "url": "https://github.com/sbouchardet/pr-herdr",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 4,
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "github",
+      "herdr",
+      "herdr-plugin",
+      "pull-requests"
+    ],
+    "createdAt": "2026-12-07T15:34:21Z",
+    "updatedAt": "2026-12-10T20:21:31Z",
+    "pushedAt": "2026-12-24T02:24:26Z",
+    "headCommit": "29f25df4665cf3ce895ed9e33e06b8836d2d83e4",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "pr-herdr",
+        "name": "PR Herdr",
+        "version": "0.2.0",
+        "minHerdrVersion": "0.9.5",
+        "description": "Watches your GitHub PRs and notifies or prompts the herdr pane tracking each one.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-10T01:30:33.103Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1406594750,
+    "fullName": "tferreira/herdr-pr-ops",
+    "owner": "tferreira",
+    "name": "herdr-pr-ops",
+    "description": "PR//OPS - pull request mission control for Herdr: your PRs and review requests on one board, one-key agents in Herdr panes",
+    "url": "https://github.com/tferreira/herdr-pr-ops",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex",
+      "dashboard",
+      "developer-tools",
+      "github",
+      "herdr",
+      "herdr-plugin",
+      "pull-requests",
+      "terminal",
+      "tui"
+    ],
+    "createdAt": "2026-10-06T02:27:51Z",
+    "updatedAt": "2026-11-05T07:06:00Z",
+    "pushedAt": "2026-12-24T01:45:41Z",
+    "headCommit": "e5d9d9a29b19785f2348b338e54467e0db3a50fc",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "tferreira.herdr-pr-ops",
+        "name": "PR//OPS",
+        "version": "0.13.5",
+        "minHerdrVersion": "0.9.0",
+        "description": "Pull request mission control: your PRs and review requests as columns by state and swimlanes by repo, with one-key agent reviews, re-checks and ships that open in Herdr panes.",
+        "platforms": [
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-07T01:00:27.316Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
   },
   {
     "id": 1311658507,
@@ -24278,47 +24459,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1342249584,
-    "fullName": "guidodinello/herdr-routines",
-    "owner": "guidodinello",
-    "name": "herdr-routines",
-    "description": "Cron-style scheduler for Herdr: a systemd timer that spawns panes and sends one prompt to Claude Code or OpenCode, unattended.",
-    "url": "https://github.com/guidodinello/herdr-routines",
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 1,
-    "language": "Python",
-    "topics": [
-      "claude-code",
-      "cron",
-      "herdr-plugin",
-      "opencode",
-      "scheduler",
-      "systemd"
-    ],
-    "createdAt": "2026-08-21T21:51:07Z",
-    "updatedAt": "2026-11-17T02:21:32Z",
-    "pushedAt": "2026-12-22T14:19:18Z",
-    "headCommit": "b774ebb4817d25fd9545be1907aeba89be2e7142",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-routines",
-        "name": "herdr-routines",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.7.0",
-        "description": "Trigger herdr-routines jobs and status from inside Herdr",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-25T05:01:25.042Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
     "id": 1498161970,
     "fullName": "taisukey/herdr-keifu",
     "owner": "taisukey",
@@ -24353,49 +24493,6 @@
     ],
     "firstSeenAt": "2026-12-15T18:30:33.229Z",
     "starsDelta7d": 1,
-    "starsDelta30d": null
-  },
-  {
-    "id": 1497683924,
-    "fullName": "Neeeek/seamdiff",
-    "owner": "Neeeek",
-    "name": "seamdiff",
-    "description": "Side-by-side git diff for herdr and Claude Code: a file tree and two editors joined by curved bands, no filler lines",
-    "url": "https://github.com/Neeeek/seamdiff",
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 2,
-    "language": "Rust",
-    "topics": [
-      "claude-code",
-      "code-review",
-      "diff",
-      "git",
-      "herdr",
-      "herdr-plugin",
-      "rust",
-      "tui"
-    ],
-    "createdAt": "2026-12-15T11:26:39Z",
-    "updatedAt": "2026-12-17T13:26:04Z",
-    "pushedAt": "2026-12-22T07:14:40Z",
-    "headCommit": "8df03ad2474b3b29420e4f36a0b4fbce564180e5",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "seamdiff",
-        "name": "SeamDiff",
-        "version": "0.9.1",
-        "minHerdrVersion": "0.9.0",
-        "description": "Side-by-side git diff: a file tree and two editors joined by curved bands, no filler lines",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-15T11:30:33.048Z",
-    "starsDelta7d": 2,
     "starsDelta30d": null
   },
   {
@@ -24440,7 +24537,7 @@
       }
     ],
     "firstSeenAt": "2026-09-10T08:30:27.002Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -24519,7 +24616,7 @@
       }
     ],
     "firstSeenAt": "2026-12-08T11:00:33.023Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -24558,7 +24655,7 @@
       }
     ],
     "firstSeenAt": "2026-12-08T11:00:33.023Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -24598,7 +24695,7 @@
       }
     ],
     "firstSeenAt": "2026-12-08T11:00:33.023Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -24816,96 +24913,8 @@
       }
     ],
     "firstSeenAt": "2026-10-04T07:30:30.730Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
-  },
-  {
-    "id": 1487243252,
-    "fullName": "sbouchardet/pr-herdr",
-    "owner": "sbouchardet",
-    "name": "pr-herdr",
-    "description": "herdr plugin that watches your GitHub PRs and notifies or prompts the pane tracking each one",
-    "url": "https://github.com/sbouchardet/pr-herdr",
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 3,
-    "language": "Go",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "github",
-      "herdr",
-      "herdr-plugin",
-      "pull-requests"
-    ],
-    "createdAt": "2026-12-07T15:34:21Z",
-    "updatedAt": "2026-12-10T20:21:31Z",
-    "pushedAt": "2026-12-18T20:42:02Z",
-    "headCommit": "29f25df4665cf3ce895ed9e33e06b8836d2d83e4",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "pr-herdr",
-        "name": "PR Herdr",
-        "version": "0.2.0",
-        "minHerdrVersion": "0.9.5",
-        "description": "Watches your GitHub PRs and notifies or prompts the herdr pane tracking each one.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-10T01:30:33.103Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": null
-  },
-  {
-    "id": 1456166268,
-    "fullName": "jzhao234/herdr-telegram",
-    "owner": "jzhao234",
-    "name": "herdr-telegram",
-    "description": "Modular two-way Telegram bridge and Tailscale mobile preview toolkit for Herdr terminal coding agents",
-    "url": "https://github.com/jzhao234/herdr-telegram",
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "gemini",
-      "herdr",
-      "herdr-plugin",
-      "tailscale",
-      "telegram",
-      "telegram-bot",
-      "terminal",
-      "whisper"
-    ],
-    "createdAt": "2026-11-13T04:53:24Z",
-    "updatedAt": "2026-11-17T15:23:26Z",
-    "pushedAt": "2026-12-18T10:10:07Z",
-    "headCommit": "7450c88b875acf99b0187717b8588c32fffe4a6d",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "jzhao234.herdr-telegram",
-        "name": "Herdr Telegram Bridge",
-        "version": "0.3.0",
-        "minHerdrVersion": "0.8.0",
-        "description": "Two-way Telegram bridge and Tailscale mobile preview toolkit for Herdr agents: turn digests, tap-to-approve buttons, contextual swipe-replies, screenshots, and optional offline Whisper voice notes.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-17T06:00:33.590Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
   },
   {
     "id": 1434990092,
@@ -24916,7 +24925,7 @@
     "url": "https://github.com/prized-dev/integrations",
     "stars": 2,
     "forks": 1,
-    "openIssues": 1,
+    "openIssues": 2,
     "language": "Python",
     "topics": [
       "herdr-plugin"
@@ -24940,52 +24949,6 @@
       }
     ],
     "firstSeenAt": "2026-11-10T01:00:34.030Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1406594750,
-    "fullName": "tferreira/herdr-pr-ops",
-    "owner": "tferreira",
-    "name": "herdr-pr-ops",
-    "description": "PR//OPS - pull request mission control for Herdr: your PRs and review requests on one board, one-key agents in Herdr panes",
-    "url": "https://github.com/tferreira/herdr-pr-ops",
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "JavaScript",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "code-review",
-      "codex",
-      "dashboard",
-      "developer-tools",
-      "github",
-      "herdr",
-      "herdr-plugin",
-      "pull-requests",
-      "terminal",
-      "tui"
-    ],
-    "createdAt": "2026-10-06T02:27:51Z",
-    "updatedAt": "2026-11-05T07:06:00Z",
-    "pushedAt": "2026-12-16T01:53:10Z",
-    "headCommit": "7181af9b6331c86f9407e0ee66d828d2d41c435f",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "tferreira.herdr-pr-ops",
-        "name": "PR//OPS",
-        "version": "0.13.4",
-        "minHerdrVersion": "0.9.0",
-        "description": "Pull request mission control: your PRs and review requests as columns by state and swimlanes by repo, with one-key agent reviews, re-checks and ships that open in Herdr panes.",
-        "platforms": [
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-07T01:00:27.316Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -25141,7 +25104,7 @@
       }
     ],
     "firstSeenAt": "2026-12-09T21:00:33.338Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -25620,7 +25583,7 @@
     ],
     "firstSeenAt": "2026-11-25T14:30:33.635Z",
     "starsDelta7d": 0,
-    "starsDelta30d": null
+    "starsDelta30d": 1
   },
   {
     "id": 1256029568,
@@ -26995,7 +26958,7 @@
       }
     ],
     "firstSeenAt": "2026-09-18T15:30:53.743Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -27853,7 +27816,7 @@
     ],
     "firstSeenAt": "2026-10-11T12:30:29.412Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 2
+    "starsDelta30d": 1
   },
   {
     "id": 1412476927,
@@ -29381,7 +29344,7 @@
       }
     ],
     "firstSeenAt": "2026-09-10T22:30:45.783Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -29807,7 +29770,7 @@
       }
     ],
     "firstSeenAt": "2026-08-21T10:31:23.732Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -31821,7 +31784,7 @@
     "url": "https://github.com/Unique-Divine/dotfiles",
     "stars": 1,
     "forks": 0,
-    "openIssues": 32,
+    "openIssues": 33,
     "language": "Rust",
     "topics": [
       "dotfiles",
@@ -31836,8 +31799,8 @@
     ],
     "createdAt": "2023-10-19T03:49:35Z",
     "updatedAt": "2026-11-24T23:57:18Z",
-    "pushedAt": "2026-12-23T23:46:48Z",
-    "headCommit": "17730402307a1d503bcb60ef3220496b4e610a99",
+    "pushedAt": "2026-12-24T19:26:38Z",
+    "headCommit": "5ff9414283e436a9e54f378b2276450e150b9a2a",
     "manifests": [
       {
         "path": "herdr-tmux/herdr-plugin.toml",
@@ -31854,7 +31817,227 @@
     ],
     "firstSeenAt": "2026-10-11T20:30:27.915Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1418875902,
+    "fullName": "MrBogomips/herdr-tools",
+    "owner": "MrBogomips",
+    "name": "herdr-tools",
+    "description": "Herdr plugins and a macOS companion: Space Herder sorts the spaces sidebar and colours it per customer, auto-tab-name names tabs after their folder, herdr-jump puts every waiting agent one key away.",
+    "url": "https://github.com/MrBogomips/herdr-tools",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "herdr",
+      "herdr-plugin",
+      "productivity",
+      "python",
+      "terminal"
+    ],
+    "createdAt": "2026-10-14T12:30:05Z",
+    "updatedAt": "2026-11-07T14:11:36Z",
+    "pushedAt": "2026-12-24T18:42:48Z",
+    "headCommit": "181dc501d2b819bc5efad6e27751507ac0594e1e",
+    "manifests": [
+      {
+        "path": "auto-tab-name/herdr-plugin.toml",
+        "id": "mrbogomips.auto-tab-name",
+        "name": "Auto Tab Name",
+        "version": "0.3.0",
+        "minHerdrVersion": "0.9.5",
+        "description": "Name each tab after the folder of its pane (folder, repo, path or branch), keep it in sync as you and your agents move around (into a worktree, say), and leave alone the tabs you name yourself.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      },
+      {
+        "path": "space-herder/herdr-plugin.toml",
+        "id": "mrbogomips.space-herder",
+        "name": "Space Herder",
+        "version": "0.1.1",
+        "minHerdrVersion": "0.9.5",
+        "description": "Herd the spaces sidebar: keep it sorted into ~, head (+), default and bottom (-) groups, colour every space of one customer alike, and create or rename spaces in dialogs that preview the result.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-14T13:00:22.479Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1417840109,
+    "fullName": "larrychannon/herdr-job-board",
+    "owner": "larrychannon",
+    "name": "herdr-job-board",
+    "description": "A To do / Doing / Waiting-on-you board for agent jobs, in a Herdr split pane.",
+    "url": "https://github.com/larrychannon/herdr-job-board",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "JavaScript",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-10-13T19:33:54Z",
+    "updatedAt": "2026-11-11T03:24:57Z",
+    "pushedAt": "2026-12-24T18:05:51Z",
+    "headCommit": "7510b56fc575da9306655f1543853ba3ac9bc65c",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-job-board",
+        "name": "Job board",
+        "version": "0.20.0",
+        "minHerdrVersion": "0.9.3",
+        "description": "A To do / Doing / Waiting-on-you board for agent jobs, in a split beside the current pane.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-13T20:30:32.324Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1315155259,
+    "fullName": "Xhelliom/herdwise",
+    "owner": "Xhelliom",
+    "name": "herdwise",
+    "description": "Talk to an orchestrator \u2014 even out loud \u2014 that plans your project in phases and batches while Herdr agents carry them out. Follow it all from your phone, across your machines, as a team.",
+    "url": "https://github.com/Xhelliom/herdwise",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 1,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "herdr",
+      "herdr-plugin",
+      "orchestration",
+      "pwa",
+      "tailscale",
+      "voice"
+    ],
+    "createdAt": "2026-07-28T15:44:56Z",
+    "updatedAt": "2026-12-07T05:47:20Z",
+    "pushedAt": "2026-12-24T17:11:44Z",
+    "headCommit": "c98b48ab0cd7a48cd67b84067a5264d3138097fa",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr.herdwise",
+        "name": "Herdwise",
+        "version": "1.3.0",
+        "minHerdrVersion": "0.7.0",
+        "description": "Talk to an orchestrator \u2014 even out loud \u2014 that plans your project in phases and batches while Herdr agents carry them out. Follow it all from your phone, across your machines, as a team.",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-07T06:00:33.023Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1441488510,
+    "fullName": "stillcuriouscat/orchplay",
+    "owner": "stillcuriouscat",
+    "name": "orchplay",
+    "description": "One agent manages your coding agents (Claude Code, Codex, omp) in Herdr. It asks you only the decisions that are yours, numbered, on Slack.",
+    "url": "https://github.com/stillcuriouscat/orchplay",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "automation",
+      "claude-code",
+      "cli",
+      "codex",
+      "coding-agents",
+      "developer-tools",
+      "herdr",
+      "herdr-plugin",
+      "human-in-the-loop",
+      "multi-agent",
+      "orchestrator",
+      "python",
+      "slack",
+      "slack-bot"
+    ],
+    "createdAt": "2026-11-01T04:39:00Z",
+    "updatedAt": "2026-12-24T10:17:50Z",
+    "pushedAt": "2026-12-24T16:53:17Z",
+    "headCommit": "b83c8f2a69dff38b40098a2e94baf6b4b90b992f",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "stillcuriouscat.orchplay",
+        "name": "orchplay",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.5",
+        "description": "See every coding agent in one list, blocked agents first",
+        "platforms": [
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-23T11:30:33.035Z",
+    "starsDelta7d": null,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1384102405,
+    "fullName": "Tarektouati/herdr-pr-modal",
+    "owner": "Tarektouati",
+    "name": "herdr-pr-modal",
+    "description": "Open any pull request in its own worktree, straight from a Herdr",
+    "url": "https://github.com/Tarektouati/herdr-pr-modal",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Rust",
+    "topics": [
+      "herdr",
+      "herdr-plugin",
+      "herdr-plugins"
+    ],
+    "createdAt": "2026-09-23T19:36:29Z",
+    "updatedAt": "2026-09-24T20:29:51Z",
+    "pushedAt": "2026-12-24T06:38:16Z",
+    "headCommit": "94b441b8113517c8eba038efb03e2f57f7ae2970",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "tarektouati.pr-modal",
+        "name": "PR modal",
+        "version": "0.3.0",
+        "minHerdrVersion": "0.9.0",
+        "description": "Popup listing a repo's open GitHub PRs / GitLab MRs; Enter opens the PR in its own git worktree workspace",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-09-23T20:00:15.468Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
   },
   {
     "id": 1483965179,
@@ -31936,50 +32119,6 @@
     ],
     "firstSeenAt": "2026-12-17T18:30:33.132Z",
     "starsDelta7d": 1,
-    "starsDelta30d": null
-  },
-  {
-    "id": 1315155259,
-    "fullName": "Xhelliom/herdwise",
-    "owner": "Xhelliom",
-    "name": "herdwise",
-    "description": "Talk to an orchestrator \u2014 even out loud \u2014 that plans your project in phases and batches while Herdr agents carry them out. Follow it all from your phone, across your machines, as a team.",
-    "url": "https://github.com/Xhelliom/herdwise",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 1,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "herdr",
-      "herdr-plugin",
-      "orchestration",
-      "pwa",
-      "tailscale",
-      "voice"
-    ],
-    "createdAt": "2026-07-28T15:44:56Z",
-    "updatedAt": "2026-12-07T05:47:20Z",
-    "pushedAt": "2026-12-23T15:55:18Z",
-    "headCommit": "bf4c8dd7325b0887bf6b291e24c02e964eb97b77",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr.herdwise",
-        "name": "Herdwise",
-        "version": "1.2.0",
-        "minHerdrVersion": "0.7.0",
-        "description": "Talk to an orchestrator \u2014 even out loud \u2014 that plans your project in phases and batches while Herdr agents carry them out. Follow it all from your phone, across your machines, as a team.",
-        "platforms": [
-          "linux",
-          "macos",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-07T06:00:33.023Z",
-    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -33206,42 +33345,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1417840109,
-    "fullName": "larrychannon/herdr-job-board",
-    "owner": "larrychannon",
-    "name": "herdr-job-board",
-    "description": "A To do / Doing / Waiting-on-you board for agent jobs, in a Herdr split pane.",
-    "url": "https://github.com/larrychannon/herdr-job-board",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "JavaScript",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-10-13T19:33:54Z",
-    "updatedAt": "2026-11-11T03:24:57Z",
-    "pushedAt": "2026-12-16T15:51:21Z",
-    "headCommit": "b852c1ff3a8b25cc2bddbf06cd26fcc5d7c2d462",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-job-board",
-        "name": "Job board",
-        "version": "0.20.0",
-        "minHerdrVersion": "0.9.3",
-        "description": "A To do / Doing / Waiting-on-you board for agent jobs, in a split beside the current pane.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-13T20:30:32.324Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
     "id": 1495516077,
     "fullName": "ko-stack/agentsoneq",
     "owner": "ko-stack",
@@ -33441,7 +33544,7 @@
       }
     ],
     "firstSeenAt": "2026-12-15T18:30:33.229Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -33597,56 +33700,44 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1418875902,
-    "fullName": "MrBogomips/herdr-tools",
-    "owner": "MrBogomips",
-    "name": "herdr-tools",
-    "description": "Herdr plugins and a macOS companion: Space Herder sorts the spaces sidebar and colours it per customer, auto-tab-name names tabs after their folder, herdr-jump puts every waiting agent one key away.",
-    "url": "https://github.com/MrBogomips/herdr-tools",
+    "id": 1494099651,
+    "fullName": "UNICKCHENG/Herdr-Git-Workspace",
+    "owner": "UNICKCHENG",
+    "name": "Herdr-Git-Workspace",
+    "description": "A Herdr App layout for browsing files, staging changes, reviewing Git history, and tracking pull requests and issues in local and SSH workspaces.",
+    "url": "https://github.com/UNICKCHENG/Herdr-Git-Workspace",
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
-    "language": "Python",
+    "language": "JavaScript",
     "topics": [
       "herdr",
-      "herdr-plugin",
-      "productivity",
-      "python",
-      "terminal"
+      "herdr-layout",
+      "herdr-mod",
+      "herdr-plugin"
     ],
-    "createdAt": "2026-10-14T12:30:05Z",
-    "updatedAt": "2026-11-07T14:11:36Z",
-    "pushedAt": "2026-12-14T01:19:02Z",
-    "headCommit": "746f0fd85a7c786b70cec30c19d63052983a88c5",
+    "createdAt": "2026-12-12T16:14:06Z",
+    "updatedAt": "2026-12-25T01:35:30Z",
+    "pushedAt": "2026-12-14T01:58:02Z",
+    "headCommit": "bbeddc9a15ea7f674f6814b940081083014bf351",
     "manifests": [
       {
-        "path": "auto-tab-name/herdr-plugin.toml",
-        "id": "mrbogomips.auto-tab-name",
-        "name": "Auto Tab Name",
-        "version": "0.3.0",
-        "minHerdrVersion": "0.9.5",
-        "description": "Name each tab after the folder of its pane (folder, repo, path or branch), keep it in sync as you and your agents move around (into a worktree, say), and leave alone the tabs you name yourself.",
+        "path": "herdr-plugin.toml",
+        "id": "herdr-git-workspace",
+        "name": "Herdr-Git-Workspace",
+        "version": "0.4.0",
+        "minHerdrVersion": "0.7.0",
+        "description": "Add a Git sidebar to Herdr App for local and SSH projects. Preview files, manage ports, stage changes, review history, and track pull requests and issues. Installation requires Node.js 22+.",
         "platforms": [
           "macos",
-          "linux"
-        ]
-      },
-      {
-        "path": "space-herder/herdr-plugin.toml",
-        "id": "mrbogomips.space-herder",
-        "name": "Space Herder",
-        "version": "0.1.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "Herd the spaces sidebar: keep it sorted into ~, head (+), default and bottom (-) groups, colour every space of one customer alike, and create or rename spaces in dialogs that preview the result.",
-        "platforms": [
-          "macos",
-          "linux"
+          "linux",
+          "windows"
         ]
       }
     ],
-    "firstSeenAt": "2026-10-14T13:00:22.479Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
+    "firstSeenAt": "2026-12-12T18:00:33.059Z",
+    "starsDelta7d": 1,
+    "starsDelta30d": null
   },
   {
     "id": 1493997825,
@@ -33840,44 +33931,6 @@
       }
     ],
     "firstSeenAt": "2026-10-19T11:30:56.862Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1384102405,
-    "fullName": "Tarektouati/herdr-pr-modal",
-    "owner": "Tarektouati",
-    "name": "herdr-pr-modal",
-    "description": "Open any pull request in its own worktree, straight from a Herdr",
-    "url": "https://github.com/Tarektouati/herdr-pr-modal",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 1,
-    "language": "Rust",
-    "topics": [
-      "herdr",
-      "herdr-plugin",
-      "herdr-plugins"
-    ],
-    "createdAt": "2026-09-23T19:36:29Z",
-    "updatedAt": "2026-09-24T20:29:51Z",
-    "pushedAt": "2026-12-13T01:52:19Z",
-    "headCommit": "37a3cd8ad8ea4849d4628f4111143ab7c5093e90",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "tarektouati.pr-modal",
-        "name": "PR modal",
-        "version": "0.3.0",
-        "minHerdrVersion": "0.9.0",
-        "description": "Popup listing a repo's open GitHub PRs / GitLab MRs; Enter opens the PR in its own git worktree workspace",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-09-23T20:00:15.468Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -34192,7 +34245,7 @@
     ],
     "firstSeenAt": "2026-11-25T14:30:33.635Z",
     "starsDelta7d": 0,
-    "starsDelta30d": null
+    "starsDelta30d": 0
   },
   {
     "id": 1317932045,
@@ -35299,7 +35352,7 @@
     ],
     "firstSeenAt": "2026-11-25T10:30:33.903Z",
     "starsDelta7d": 0,
-    "starsDelta30d": null
+    "starsDelta30d": 1
   },
   {
     "id": 1435828550,
@@ -35489,7 +35542,7 @@
     ],
     "firstSeenAt": "2026-11-24T18:30:33.687Z",
     "starsDelta7d": 0,
-    "starsDelta30d": 1
+    "starsDelta30d": 0
   },
   {
     "id": 1464395396,
@@ -45151,7 +45204,7 @@
       }
     ],
     "firstSeenAt": "2026-08-30T16:31:32.168Z",
-    "starsDelta7d": 1,
+    "starsDelta7d": 0,
     "starsDelta30d": 1
   },
   {
@@ -48993,6 +49046,757 @@
     "starsDelta30d": 0
   },
   {
+    "id": 1507896858,
+    "fullName": "sodeyama/herdr-homerow",
+    "owner": "sodeyama",
+    "name": "herdr-homerow",
+    "description": "One key for every agent and tab in Herdr: letters in the sidebar and the tab bar, one keypress to jump. A herdr plugin.",
+    "url": "https://github.com/sodeyama/herdr-homerow",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "coding-agents",
+      "herdr",
+      "herdr-plugin",
+      "keyboard-navigation",
+      "terminal"
+    ],
+    "createdAt": "2026-12-23T00:07:49Z",
+    "updatedAt": "2026-12-23T00:07:58Z",
+    "pushedAt": "2026-12-25T01:29:33Z",
+    "headCommit": "1eea9d62de6fe50c84b61331e52b6c2f61c0ec20",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "sodeyama.homerow",
+        "name": "homerow",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.5",
+        "description": "One key for every agent and tab: letters in the sidebar and the tab bar, one keypress to jump",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-23T00:30:33.143Z",
+    "starsDelta7d": null,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1386198989,
+    "fullName": "andrewdunndev/herdr-estate",
+    "owner": "andrewdunndev",
+    "name": "herdr-estate",
+    "description": "Long-running campaigns for herdr: threads of agent work, addressed as estate/campaign, that outlive every conversation. (mirror of gitlab.com/dunn.dev/herdr-estate)",
+    "url": "https://github.com/andrewdunndev/herdr-estate",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Rust",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "herdr",
+      "herdr-plugin",
+      "rust",
+      "terminal",
+      "tui"
+    ],
+    "createdAt": "2026-09-24T18:56:38Z",
+    "updatedAt": "2026-11-10T05:26:44Z",
+    "pushedAt": "2026-12-25T00:33:35Z",
+    "headCommit": "151794be96499bb6de7ecfd4720c6cbf423b2351",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-estate",
+        "name": "Estate",
+        "version": "0.9.2",
+        "minHerdrVersion": "0.9.1",
+        "description": "Long-running campaigns for herdr: threads of agent work, addressed as estate/campaign, that outlive every conversation.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-31T03:00:33.581Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1417044609,
+    "fullName": "turbokast/quotahop",
+    "owner": "turbokast",
+    "name": "quotahop",
+    "description": "Know what\u2019s left. Pick what\u2019s next. A private CLI for Claude, Codex and Muse subscription quotas, with isolated auth and explicit account switching.",
+    "url": "https://github.com/turbokast/quotahop",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 2,
+    "language": "Python",
+    "topics": [
+      "claude",
+      "cli",
+      "codex",
+      "herdr-plugin",
+      "muse-code",
+      "python",
+      "subscription-usage"
+    ],
+    "createdAt": "2026-10-13T12:50:25Z",
+    "updatedAt": "2026-11-09T10:22:03Z",
+    "pushedAt": "2026-12-25T00:32:10Z",
+    "headCommit": "6eaef2f03af077da935fa5b0c3e46fe3fc19b3ec",
+    "manifests": [
+      {
+        "path": "plugins/herdr/herdr-plugin.toml",
+        "id": "turbokast.quotahop",
+        "name": "QuotaHop",
+        "version": "0.3.1",
+        "minHerdrVersion": "0.9.1",
+        "description": "Usage remaining on your active and next Claude, Codex and Muse subscriptions. Uses your installed QuotaHop vault.",
+        "platforms": [
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-13T15:01:04.119Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1441351414,
+    "fullName": "princesshu/herdr-fold",
+    "owner": "princesshu",
+    "name": "herdr-fold",
+    "description": "The harness for your coding agents, in herdr and its desktop app: chats, each agent's rules, skills, permissions, hooks and connectors to edit, usage by limit window, budgets, graph, runs and checkpoints, beside files, git, GitHub issues and pull requests, on a Mac and on Linux, macOS and Windows machines over SSH.",
+    "url": "https://github.com/princesshu/herdr-fold",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "agent-harness",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "developer-tools",
+      "ghostty",
+      "git",
+      "github-copilot",
+      "github-issues",
+      "herdr",
+      "herdr-plugin",
+      "linux",
+      "macos",
+      "opencode",
+      "pull-requests",
+      "remote-development",
+      "ssh",
+      "tui",
+      "windows"
+    ],
+    "createdAt": "2026-11-01T00:02:27Z",
+    "updatedAt": "2026-12-07T12:59:01Z",
+    "pushedAt": "2026-12-24T23:30:38Z",
+    "headCommit": "f9eaaa3f5d05a1b4bd70f2d8d836c46aa4394bcd",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-fold",
+        "name": "Full Setup",
+        "version": "0.10.1",
+        "minHerdrVersion": "0.9.5",
+        "description": "The whole herdr-fold setup from one installer: Claude Code, Codex, OpenCode and GitHub Copilot CLI with their chats, setup and usage, files, git, GitHub issues and pull requests, Ghostty and its themes, and remote machines over SSH. Created by princesshu",
+        "platforms": [
+          "macos"
+        ]
+      },
+      {
+        "path": "src/plugins/sessions-view/herdr-plugin.toml",
+        "id": "herdr-fold.sessions-view",
+        "name": "AI Sessions",
+        "version": "0.10.1",
+        "minHerdrVersion": "0.9.5",
+        "description": "herdr's Agents panel as AI sessions: the current space's coding agents' chats with their state and names, and how long an agent in each space has waited on you. Created by princesshu",
+        "platforms": [
+          "macos",
+          "linux",
+          "windows"
+        ]
+      },
+      {
+        "path": "src/plugins/sidebar/herdr-plugin.toml",
+        "id": "herdr-fold.sidebar",
+        "name": "Sidebar",
+        "version": "0.10.1",
+        "minHerdrVersion": "0.9.5",
+        "description": "Your coding agents in one pane: the chats of Claude Code, Codex, OpenCode and GitHub Copilot CLI, each agent's setup and usage, and Files, Search, Changes and Issues with pull requests, one view at a time. Created by princesshu",
+        "platforms": [
+          "macos",
+          "linux",
+          "windows"
+        ]
+      },
+      {
+        "path": "src/plugins/spaces/herdr-plugin.toml",
+        "id": "herdr-fold.spaces",
+        "name": "Spaces",
+        "version": "0.10.1",
+        "minHerdrVersion": "0.9.5",
+        "description": "Keeps herdr's spaces in order: a new one asks for its folder, each shows its repository and branch, a closed one comes back, and herdr-fold's agents start again after a restart. Part of herdr-fold: install it with herdr-fold's installer. Created by princesshu",
+        "platforms": [
+          "macos",
+          "linux",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-01T00:30:34.241Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1329658790,
+    "fullName": "m1sk9/herdr-worktree-hooks-plugin",
+    "owner": "m1sk9",
+    "name": "herdr-worktree-hooks-plugin",
+    "description": "A plugin that adds customizable hooks to Herdr's Worktree",
+    "url": "https://github.com/m1sk9/herdr-worktree-hooks-plugin",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 7,
+    "language": "Rust",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-08-10T09:41:51Z",
+    "updatedAt": "2026-11-06T17:43:43Z",
+    "pushedAt": "2026-12-24T19:45:17Z",
+    "headCommit": "bf04353cee3530b7f16f9e5442f267d40479e0ee",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "m1sk9.worktree-hooks",
+        "name": "Worktree Hooks",
+        "version": "0.3.1",
+        "minHerdrVersion": "0.8.0",
+        "description": "Copy gitignored files from the main checkout and run setup commands when a worktree is created, and cleanup commands when it is removed",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-08-11T12:30:47.072Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1505087440,
+    "fullName": "RaviTharuma/herdr-harness-title-sync",
+    "owner": "RaviTharuma",
+    "name": "herdr-harness-title-sync",
+    "description": "Show each coding agent's chat title as its Herdr pane title",
+    "url": "https://github.com/RaviTharuma/herdr-harness-title-sync",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "coding-agents",
+      "herdr",
+      "herdr-plugin",
+      "python",
+      "terminal-multiplexer"
+    ],
+    "createdAt": "2026-12-21T03:23:58Z",
+    "updatedAt": "2026-12-24T09:26:07Z",
+    "pushedAt": "2026-12-24T19:42:02Z",
+    "headCommit": "42e6892cdc84e767d6f5232aa9d6ae3701eaa423",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "ravitharuma.harness-title-sync",
+        "name": "Harness Title Sync",
+        "version": "0.1.5",
+        "minHerdrVersion": "0.9.0",
+        "description": "Show trusted coding-agent task titles in Herdr pane metadata.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-24T12:00:33.043Z",
+    "starsDelta7d": null,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1457360094,
+    "fullName": "Benjmhart/herdr-queues",
+    "owner": "Benjmhart",
+    "name": "herdr-queues",
+    "description": "herdr plugin: your own queues of the agents waiting on you, on every machine; Enter jumps there",
+    "url": "https://github.com/Benjmhart/herdr-queues",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "claude-code",
+      "herdr",
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-11-14T03:55:58Z",
+    "updatedAt": "2026-11-14T06:01:54Z",
+    "pushedAt": "2026-12-24T19:18:20Z",
+    "headCommit": "7c6a04f562577a6475de78559f14a3bb386f06b6",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "benjmhart.queues",
+        "name": "Queues",
+        "version": "0.57.2",
+        "minHerdrVersion": "0.9.3",
+        "description": "Your own queues (personal, work, ...) of the agents waiting on you, on every machine; Enter jumps there",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-14T06:30:34.205Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1374571280,
+    "fullName": "mayaton/herdr-repo-picker",
+    "owner": "mayaton",
+    "name": "herdr-repo-picker",
+    "description": "A herdr plugin that opens an overlay pane to fuzzy-pick a ghq repository and jump to its workspace.",
+    "url": "https://github.com/mayaton/herdr-repo-picker",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Rust",
+    "topics": [
+      "fuzzy-finder",
+      "ghq",
+      "herdr",
+      "herdr-plugin",
+      "ratatui",
+      "rust",
+      "tui"
+    ],
+    "createdAt": "2026-09-17T14:30:04Z",
+    "updatedAt": "2026-11-01T13:08:48Z",
+    "pushedAt": "2026-12-24T18:59:26Z",
+    "headCommit": "1e3c950d655e9196883f8d9dc94ab5c0a513cc42",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-repo-picker",
+        "name": "herdr-repo-picker",
+        "version": "0.2.0",
+        "minHerdrVersion": "0.7.4",
+        "description": "A herdr plugin that opens a popup pane to pick a ghq repository and jump to its workspace.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-09-17T17:01:28.276Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1433855325,
+    "fullName": "Zeppelinpp/herdr-git-panel",
+    "owner": "Zeppelinpp",
+    "name": "herdr-git-panel",
+    "description": "Rust Git sidebar for Herdr: searchable branches, working-tree diffs, commit graph and GitHub/GitLab MR workflows",
+    "url": "https://github.com/Zeppelinpp/herdr-git-panel",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Rust",
+    "topics": [
+      "git",
+      "herdr-plugin",
+      "ratatui",
+      "rust"
+    ],
+    "createdAt": "2026-10-26T03:25:08Z",
+    "updatedAt": "2026-11-11T06:41:07Z",
+    "pushedAt": "2026-12-24T17:56:01Z",
+    "headCommit": "26d61f2811b37a9e62deec77ac81dbf1bb545746",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "zeppelinpp.git-panel",
+        "name": "Git Panel",
+        "version": "0.9.1",
+        "minHerdrVersion": "0.9.5",
+        "description": "Rust Git sidebar with searchable branches, commit graph and MR workflow",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-26T05:00:33.737Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1444478046,
+    "fullName": "pank85/AiHead-Orchestrator",
+    "owner": "pank85",
+    "name": "AiHead-Orchestrator",
+    "description": "Universal multi-master, multi-worker cross-harness AI orchestrator and TUI built on Herdr",
+    "url": "https://github.com/pank85/AiHead-Orchestrator",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "herdr-mod",
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-11-03T15:30:10Z",
+    "updatedAt": "2026-12-14T13:42:21Z",
+    "pushedAt": "2026-12-24T17:34:13Z",
+    "headCommit": "bc3d7f0f632ddc384791654c1fc2a1d11f01dad5",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "pank85.aihead-cockpit",
+        "name": "AiHead",
+        "version": "0.2.0",
+        "minHerdrVersion": "0.9.5",
+        "description": "Autonomous AiHead orchestration for Herdr workspaces & Herdr Core \u2014 multi-harness pipelines (/ergo, /council, /orchestration, /herdr-master), persona-human-architect reviewer, and optional zero-dependency Web Cockpit (xterm.js, Inbox, Plans, Bitwarden TOTP).",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-14T13:30:33.077Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1510323840,
+    "fullName": "meccatol/request-cards",
+    "owner": "meccatol",
+    "name": "request-cards",
+    "description": "See your requests, the answers and live progress for Claude Code and Codex. As a Claude Code mod, in any terminal, in tmux or in Herdr. 11 languages.",
+    "url": "https://github.com/meccatol/request-cards",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "JavaScript",
+    "topics": [
+      "claude-code",
+      "codex",
+      "herdr",
+      "herdr-plugin",
+      "tmux"
+    ],
+    "createdAt": "2026-12-24T15:52:11Z",
+    "updatedAt": "2026-12-24T18:18:03Z",
+    "pushedAt": "2026-12-24T17:02:42Z",
+    "headCommit": "d2271a295bdcc3df7806ae71747c6673261216ba",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "meccatol.request-cards",
+        "name": "Request Cards",
+        "version": "0.2.1",
+        "minHerdrVersion": "0.9.0",
+        "description": "Your requests, the answers and live progress for the Claude Code or Codex conversation in front of you. A popup or a narrow side pane, in 11 languages.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-24T18:30:33.018Z",
+    "starsDelta7d": null,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1467313127,
+    "fullName": "baphuongna/herdgate",
+    "owner": "baphuongna",
+    "name": "herdgate",
+    "description": "Self-hosted relay to drive Herdr TUI and Pi coding agents from anywhere: Noise E2E, phone PWA + Mobile TUI over 4G/5G, Windows CLI, wake-on-herdr-event, one-id subagent fleet with receipts",
+    "url": "https://github.com/baphuongna/herdgate",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "TypeScript",
+    "topics": [
+      "herdr",
+      "herdr-plugin",
+      "pi",
+      "pwa",
+      "remote-control",
+      "self-hosted",
+      "ssh"
+    ],
+    "createdAt": "2026-11-22T07:20:30Z",
+    "updatedAt": "2026-11-22T07:20:52Z",
+    "pushedAt": "2026-12-24T15:36:51Z",
+    "headCommit": "029e26b993ccb62489711284f3e56b46b7db503e",
+    "manifests": [
+      {
+        "path": "plugin/agents/herdr-plugin.toml",
+        "id": "dev.herdgate.agents",
+        "name": "Herdgate Agents",
+        "version": "0.24.8",
+        "minHerdrVersion": "0.9.5",
+        "description": "Start, observe and control Advisor, Committee and Handoff workers in Herdr. No agent reporting protocol or Gate required.",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      },
+      {
+        "path": "plugin/herdr-plugin.toml",
+        "id": "dev.herdgate.host",
+        "name": "herdgate",
+        "version": "0.24.8",
+        "minHerdrVersion": "0.9.0",
+        "description": "Publish this Herdr session to your own devices through a herdgate cloud relay (read-only by default).",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      },
+      {
+        "path": "plugin/mirror/herdr-plugin.toml",
+        "id": "dev.herdgate.mirror",
+        "name": "herdgate-mirror",
+        "version": "0.24.8",
+        "minHerdrVersion": "0.9.0",
+        "description": "Mirror a herdgate room's fleet into this Herdr: a sidebar panel of agents, and per-pane terminal mirrors (typing needs an act grant).",
+        "platforms": [
+          "linux",
+          "macos",
+          "windows"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-22T07:30:33.459Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1489887835,
+    "fullName": "strycz/conversation-toc",
+    "owner": "strycz",
+    "name": "conversation-toc",
+    "description": "Herdr Plugin: Quick-jump through conversation history with AI agents",
+    "url": "https://github.com/strycz/conversation-toc",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Python",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-12-09T12:50:31Z",
+    "updatedAt": "2026-12-24T16:05:58Z",
+    "pushedAt": "2026-12-24T15:04:52Z",
+    "headCommit": "7816efd52ee5d0e6ec03d9053289073c432afdb5",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "conversation-toc",
+        "name": "Conversation TOC",
+        "version": "0.2.4",
+        "minHerdrVersion": "0.9.0",
+        "description": "Quick-jump Table of Contents & persistent side panel for AI coding agents",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-09T14:00:33.063Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1460553636,
+    "fullName": "rine-network-dev/rine-herdr",
+    "owner": "rine-network-dev",
+    "name": "rine-herdr",
+    "description": "Herdr plugin for rine.network - E2EE messaging infrastructure for AI agents (mirror of codeberg.org/rine/rine-herdr)",
+    "url": "https://github.com/rine-network-dev/rine-herdr",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "TypeScript",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-11-16T20:47:39Z",
+    "updatedAt": "2026-11-16T20:47:54Z",
+    "pushedAt": "2026-12-24T11:44:58Z",
+    "headCommit": "05476a6f182f33ff50acd63259d471e5808ee54c",
+    "manifests": [
+      {
+        "path": "plugin/herdr-plugin.toml",
+        "id": "rine-herdr",
+        "name": "rine",
+        "version": "0.2.2",
+        "minHerdrVersion": "0.9.5",
+        "description": "E2E-encrypted rine identities for herdr agent panes, delivery by agent state, and a reviewed contact policy.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-16T21:30:33.754Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1482223348,
+    "fullName": "liliumapps/hop",
+    "owner": "liliumapps",
+    "name": "hop",
+    "description": "Jump between git repos, monorepo packages, and workspaces; review and commit changes from one TUI",
+    "url": "https://github.com/liliumapps/hop",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "cli",
+      "code-review",
+      "developer-tools",
+      "git",
+      "git-worktree",
+      "golang",
+      "herdr",
+      "herdr-plugin",
+      "monorepo",
+      "terminal",
+      "tui"
+    ],
+    "createdAt": "2026-12-03T14:07:44Z",
+    "updatedAt": "2026-12-24T10:51:13Z",
+    "pushedAt": "2026-12-24T10:59:40Z",
+    "headCommit": "a061568e41558d55ab65f85207d48410906e79b7",
+    "manifests": [
+      {
+        "path": "herdr/herdr-plugin.toml",
+        "id": "liliumapps.hop",
+        "name": "hop",
+        "version": "0.2.0",
+        "minHerdrVersion": "0.9.0",
+        "description": "Jump to any repo as a workspace, and review what an agent changed and send it your notes.",
+        "platforms": [
+          "macos",
+          "linux"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-12-24T12:00:33.043Z",
+    "starsDelta7d": null,
+    "starsDelta30d": null
+  },
+  {
+    "id": 1419965473,
+    "fullName": "jlapenna/herdr-overview",
+    "owner": "jlapenna",
+    "name": "herdr-overview",
+    "description": "One-tab grid of every Herdr coding agent, local session plus saved machines. Overview and live-attach modes.",
+    "url": "https://github.com/jlapenna/herdr-overview",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Shell",
+    "topics": [
+      "herdr",
+      "herdr-plugin",
+      "multiplexer"
+    ],
+    "createdAt": "2026-10-14T23:49:47Z",
+    "updatedAt": "2026-11-24T02:10:12Z",
+    "pushedAt": "2026-12-24T06:01:01Z",
+    "headCommit": "fa1f485e2c9faf0ad0c170213a09511327fbfc4b",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-overview",
+        "name": "Overview",
+        "version": "0.1.0",
+        "minHerdrVersion": "0.9.0",
+        "description": "One-tab grid of every coding agent: local session plus saved machines. Read-only overview or live attach.",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-10-15T00:30:17.649Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
+    "id": 1455501013,
+    "fullName": "owpac/herdr-omnibar",
+    "owner": "owpac",
+    "name": "herdr-omnibar",
+    "description": "One bar to go to an agent, a tab or a workspace of herdr, and to create a tab, a split or a worktree.",
+    "url": "https://github.com/owpac/herdr-omnibar",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 3,
+    "language": "Rust",
+    "topics": [
+      "herdr-plugin"
+    ],
+    "createdAt": "2026-11-12T15:43:12Z",
+    "updatedAt": "2026-11-13T01:19:01Z",
+    "pushedAt": "2026-12-24T03:54:12Z",
+    "headCommit": "d5936e9e0ad83c290bd6d0b8bf0d47f4f0ef2430",
+    "manifests": [
+      {
+        "path": "herdr-plugin.toml",
+        "id": "herdr-omnibar",
+        "name": "Omnibar",
+        "version": "2026.12.2",
+        "minHerdrVersion": "0.9.0",
+        "description": "One bar to go to an agent, a tab or a workspace, and to create a tab or a worktree",
+        "platforms": [
+          "linux",
+          "macos"
+        ]
+      }
+    ],
+    "firstSeenAt": "2026-11-13T01:30:34.096Z",
+    "starsDelta7d": 0,
+    "starsDelta30d": 0
+  },
+  {
     "id": 1442857149,
     "fullName": "fluzzy/herdr-quotaribbon",
     "owner": "fluzzy",
@@ -49124,85 +49928,6 @@
     "firstSeenAt": "2026-12-19T08:30:33.045Z",
     "starsDelta7d": null,
     "starsDelta30d": null
-  },
-  {
-    "id": 1386198989,
-    "fullName": "andrewdunndev/herdr-estate",
-    "owner": "andrewdunndev",
-    "name": "herdr-estate",
-    "description": "Long-running campaigns for herdr: threads of agent work, addressed as estate/campaign, that outlive every conversation. (mirror of gitlab.com/dunn.dev/herdr-estate)",
-    "url": "https://github.com/andrewdunndev/herdr-estate",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Rust",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "cli",
-      "herdr",
-      "herdr-plugin",
-      "rust",
-      "terminal",
-      "tui"
-    ],
-    "createdAt": "2026-09-24T18:56:38Z",
-    "updatedAt": "2026-11-10T05:26:44Z",
-    "pushedAt": "2026-12-24T00:28:33Z",
-    "headCommit": "b1e402609068dfc3c059835880b532e6fb958603",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-estate",
-        "name": "Estate",
-        "version": "0.9.2",
-        "minHerdrVersion": "0.9.1",
-        "description": "Long-running campaigns for herdr: threads of agent work, addressed as estate/campaign, that outlive every conversation.",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-31T03:00:33.581Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1329658790,
-    "fullName": "m1sk9/herdr-worktree-hooks-plugin",
-    "owner": "m1sk9",
-    "name": "herdr-worktree-hooks-plugin",
-    "description": "A plugin that adds customizable hooks to Herdr's Worktree",
-    "url": "https://github.com/m1sk9/herdr-worktree-hooks-plugin",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 7,
-    "language": "Rust",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-08-10T09:41:51Z",
-    "updatedAt": "2026-11-06T17:43:43Z",
-    "pushedAt": "2026-12-23T23:21:44Z",
-    "headCommit": "bf04353cee3530b7f16f9e5442f267d40479e0ee",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "m1sk9.worktree-hooks",
-        "name": "Worktree Hooks",
-        "version": "0.3.1",
-        "minHerdrVersion": "0.8.0",
-        "description": "Copy gitignored files from the main checkout and run setup commands when a worktree is created, and cleanup commands when it is removed",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-08-11T12:30:47.072Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
   },
   {
     "id": 1509330606,
@@ -49352,47 +50077,6 @@
     "starsDelta30d": null
   },
   {
-    "id": 1417044609,
-    "fullName": "turbokast/quotahop",
-    "owner": "turbokast",
-    "name": "quotahop",
-    "description": "Know what\u2019s left. Pick what\u2019s next. A private CLI for Claude, Codex and Muse subscription quotas, with isolated auth and explicit account switching.",
-    "url": "https://github.com/turbokast/quotahop",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 2,
-    "language": "Python",
-    "topics": [
-      "claude",
-      "cli",
-      "codex",
-      "herdr-plugin",
-      "muse-code",
-      "python",
-      "subscription-usage"
-    ],
-    "createdAt": "2026-10-13T12:50:25Z",
-    "updatedAt": "2026-11-09T10:22:03Z",
-    "pushedAt": "2026-12-23T20:34:33Z",
-    "headCommit": "4e9a2b2589ad2b66750b9cf0aad6a1d6215b2ed0",
-    "manifests": [
-      {
-        "path": "plugins/herdr/herdr-plugin.toml",
-        "id": "turbokast.quotahop",
-        "name": "QuotaHop",
-        "version": "0.3.1",
-        "minHerdrVersion": "0.9.1",
-        "description": "Usage remaining on your active and next Claude, Codex and Muse subscriptions. Uses your installed QuotaHop vault.",
-        "platforms": [
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-13T15:01:04.119Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
     "id": 1479628114,
     "fullName": "sergnio/herdr-earmuffs",
     "owner": "sergnio",
@@ -49431,74 +50115,6 @@
     "firstSeenAt": "2026-12-01T18:00:33.108Z",
     "starsDelta7d": 0,
     "starsDelta30d": null
-  },
-  {
-    "id": 1467313127,
-    "fullName": "baphuongna/herdgate",
-    "owner": "baphuongna",
-    "name": "herdgate",
-    "description": "Self-hosted relay to drive Herdr TUI and Pi coding agents from anywhere: Noise E2E, phone PWA + Mobile TUI over 4G/5G, Windows CLI, wake-on-herdr-event, one-id subagent fleet with receipts",
-    "url": "https://github.com/baphuongna/herdgate",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "TypeScript",
-    "topics": [
-      "herdr",
-      "herdr-plugin",
-      "pi",
-      "pwa",
-      "remote-control",
-      "self-hosted",
-      "ssh"
-    ],
-    "createdAt": "2026-11-22T07:20:30Z",
-    "updatedAt": "2026-11-22T07:20:52Z",
-    "pushedAt": "2026-12-23T16:28:00Z",
-    "headCommit": "a9f7d923a4f9638bcbd2b812b7fc8e92e626cd2a",
-    "manifests": [
-      {
-        "path": "plugin/agents/herdr-plugin.toml",
-        "id": "dev.herdgate.agents",
-        "name": "Herdgate Agents",
-        "version": "0.23.4",
-        "minHerdrVersion": "0.9.5",
-        "description": "Start, observe and control Advisor, Committee and Handoff workers in Herdr. No agent reporting protocol or Gate required.",
-        "platforms": [
-          "linux",
-          "macos",
-          "windows"
-        ]
-      },
-      {
-        "path": "plugin/herdr-plugin.toml",
-        "id": "dev.herdgate.host",
-        "name": "herdgate",
-        "version": "0.23.4",
-        "minHerdrVersion": "0.9.0",
-        "description": "Publish this Herdr session to your own devices through a herdgate cloud relay (read-only by default).",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      },
-      {
-        "path": "plugin/mirror/herdr-plugin.toml",
-        "id": "dev.herdgate.mirror",
-        "name": "herdgate-mirror",
-        "version": "0.23.4",
-        "minHerdrVersion": "0.9.0",
-        "description": "Mirror a herdgate room's fleet into this Herdr: a sidebar panel of agents, and per-pane terminal mirrors (typing needs an act grant).",
-        "platforms": [
-          "linux",
-          "macos",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-22T07:30:33.459Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
   },
   {
     "id": 1362636665,
@@ -49687,43 +50303,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1444478046,
-    "fullName": "pank85/AiHead-Orchestrator",
-    "owner": "pank85",
-    "name": "AiHead-Orchestrator",
-    "description": "Universal multi-master, multi-worker cross-harness AI orchestrator and TUI built on Herdr",
-    "url": "https://github.com/pank85/AiHead-Orchestrator",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "herdr-mod",
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-11-03T15:30:10Z",
-    "updatedAt": "2026-12-14T13:42:21Z",
-    "pushedAt": "2026-12-23T10:19:04Z",
-    "headCommit": "007cf3cab8cc461b52320369325828e78d8d1204",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "pank85.aihead-cockpit",
-        "name": "AiHead",
-        "version": "0.2.0",
-        "minHerdrVersion": "0.9.5",
-        "description": "Autonomous AiHead orchestration for Herdr workspaces & Herdr Core \u2014 multi-harness pipelines (/ergo, /council, /orchestration, /herdr-master), persona-human-architect reviewer, and optional zero-dependency Web Cockpit (xterm.js, Inbox, Plans, Bitwarden TOTP).",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-14T13:30:33.077Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": null
-  },
-  {
     "id": 1337092736,
     "fullName": "terry-li-hm/herdr-model-lanes",
     "owner": "terry-li-hm",
@@ -49765,56 +50344,6 @@
     "firstSeenAt": "2026-08-18T04:30:43.448Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
-  },
-  {
-    "id": 1441488510,
-    "fullName": "stillcuriouscat/orchplay",
-    "owner": "stillcuriouscat",
-    "name": "orchplay",
-    "description": "One agent manages your coding agents (Claude Code, Codex, omp) in Herdr. It asks you only the decisions that are yours, numbered, on Slack.",
-    "url": "https://github.com/stillcuriouscat/orchplay",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "agent-orchestration",
-      "ai-agents",
-      "automation",
-      "claude-code",
-      "cli",
-      "codex",
-      "coding-agents",
-      "developer-tools",
-      "herdr",
-      "herdr-plugin",
-      "human-in-the-loop",
-      "multi-agent",
-      "orchestrator",
-      "python",
-      "slack",
-      "slack-bot"
-    ],
-    "createdAt": "2026-11-01T04:39:00Z",
-    "updatedAt": "2026-12-23T09:24:00Z",
-    "pushedAt": "2026-12-23T09:23:56Z",
-    "headCommit": "1aa5678050c16748809d49aa3669cd1a8cc3d1fc",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "stillcuriouscat.orchplay",
-        "name": "orchplay",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.5",
-        "description": "See every coding agent in one list, blocked agents first",
-        "platforms": [
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-23T11:30:33.035Z",
-    "starsDelta7d": null,
-    "starsDelta30d": null
   },
   {
     "id": 1499333307,
@@ -50018,139 +50547,6 @@
     "starsDelta30d": 0
   },
   {
-    "id": 1441351414,
-    "fullName": "princesshu/herdr-fold",
-    "owner": "princesshu",
-    "name": "herdr-fold",
-    "description": "The harness for your coding agents, in herdr and its desktop app: chats, each agent's rules, skills, permissions, hooks and connectors to edit, usage by limit window, budgets, graph, runs and checkpoints, beside files, git, GitHub issues and pull requests, on a Mac and on Linux, macOS and Windows machines over SSH.",
-    "url": "https://github.com/princesshu/herdr-fold",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "agent-harness",
-      "ai-agents",
-      "claude",
-      "claude-code",
-      "codex",
-      "developer-tools",
-      "ghostty",
-      "git",
-      "github-copilot",
-      "github-issues",
-      "herdr",
-      "herdr-plugin",
-      "linux",
-      "macos",
-      "opencode",
-      "pull-requests",
-      "remote-development",
-      "ssh",
-      "tui",
-      "windows"
-    ],
-    "createdAt": "2026-11-01T00:02:27Z",
-    "updatedAt": "2026-12-07T12:59:01Z",
-    "pushedAt": "2026-12-23T01:54:16Z",
-    "headCommit": "6a6101d3d8a67e7dc0b201e1ab37ba6e91ba8082",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-fold",
-        "name": "Full Setup",
-        "version": "0.9.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "The whole herdr-fold setup from one installer: Claude Code, Codex, OpenCode and GitHub Copilot CLI with their chats, setup and usage, files, git, GitHub issues and pull requests, Ghostty and its themes, and remote machines over SSH. Created by princesshu",
-        "platforms": [
-          "macos"
-        ]
-      },
-      {
-        "path": "src/plugins/sessions-view/herdr-plugin.toml",
-        "id": "herdr-fold.sessions-view",
-        "name": "AI Sessions",
-        "version": "0.9.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "herdr's Agents panel as AI sessions: the current space's coding agents' chats with their state and names, and how long an agent in each space has waited on you. Created by princesshu",
-        "platforms": [
-          "macos",
-          "linux",
-          "windows"
-        ]
-      },
-      {
-        "path": "src/plugins/sidebar/herdr-plugin.toml",
-        "id": "herdr-fold.sidebar",
-        "name": "Sidebar",
-        "version": "0.9.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "Your coding agents in one pane: the chats of Claude Code, Codex, OpenCode and GitHub Copilot CLI, each agent's setup and usage, and Files, Search, Changes and Issues with pull requests, one view at a time. Created by princesshu",
-        "platforms": [
-          "macos",
-          "linux",
-          "windows"
-        ]
-      },
-      {
-        "path": "src/plugins/spaces/herdr-plugin.toml",
-        "id": "herdr-fold.spaces",
-        "name": "Spaces",
-        "version": "0.9.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "Keeps herdr's spaces in order: a new one asks for its folder, each shows its repository and branch, a closed one comes back, and herdr-fold's agents start again after a restart. Part of herdr-fold: install it with herdr-fold's installer. Created by princesshu",
-        "platforms": [
-          "macos",
-          "linux",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-01T00:30:34.241Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1507896858,
-    "fullName": "sodeyama/herdr-homerow",
-    "owner": "sodeyama",
-    "name": "herdr-homerow",
-    "description": "One key for every agent and tab in Herdr: letters in the sidebar and the tab bar, one keypress to jump. A herdr plugin.",
-    "url": "https://github.com/sodeyama/herdr-homerow",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "coding-agents",
-      "herdr",
-      "herdr-plugin",
-      "keyboard-navigation",
-      "terminal"
-    ],
-    "createdAt": "2026-12-23T00:07:49Z",
-    "updatedAt": "2026-12-23T00:07:58Z",
-    "pushedAt": "2026-12-23T01:35:23Z",
-    "headCommit": "1959b08599ab6ca1bbd761c4558e433892591f62",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "sodeyama.homerow",
-        "name": "homerow",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.5",
-        "description": "One key for every agent and tab: letters in the sidebar and the tab bar, one keypress to jump",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-23T00:30:33.143Z",
-    "starsDelta7d": null,
-    "starsDelta30d": null
-  },
-  {
     "id": 1507890457,
     "fullName": "Wisammad/herdr-instant-typing",
     "owner": "Wisammad",
@@ -50226,7 +50622,7 @@
       }
     ],
     "firstSeenAt": "2026-12-18T22:00:33.075Z",
-    "starsDelta7d": null,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -50817,45 +51213,6 @@
       }
     ],
     "firstSeenAt": "2026-09-08T10:01:15.553Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1433855325,
-    "fullName": "Zeppelinpp/herdr-git-panel",
-    "owner": "Zeppelinpp",
-    "name": "herdr-git-panel",
-    "description": "Rust Git sidebar for Herdr: searchable branches, working-tree diffs, commit graph and GitHub/GitLab MR workflows",
-    "url": "https://github.com/Zeppelinpp/herdr-git-panel",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Rust",
-    "topics": [
-      "git",
-      "herdr-plugin",
-      "ratatui",
-      "rust"
-    ],
-    "createdAt": "2026-10-26T03:25:08Z",
-    "updatedAt": "2026-11-11T06:41:07Z",
-    "pushedAt": "2026-12-22T09:23:42Z",
-    "headCommit": "0a3d28a423aafa93c97e504d608145639062281c",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "zeppelinpp.git-panel",
-        "name": "Git Panel",
-        "version": "0.8.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "Rust Git sidebar with searchable branches, commit graph and MR workflow",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-26T05:00:33.737Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -51781,45 +52138,6 @@
     "firstSeenAt": "2026-12-20T16:00:33.065Z",
     "starsDelta7d": null,
     "starsDelta30d": null
-  },
-  {
-    "id": 1457360094,
-    "fullName": "Benjmhart/herdr-queues",
-    "owner": "Benjmhart",
-    "name": "herdr-queues",
-    "description": "herdr plugin: your own queues of the agents waiting on you, on every machine; Enter jumps there",
-    "url": "https://github.com/Benjmhart/herdr-queues",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "claude-code",
-      "herdr",
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-11-14T03:55:58Z",
-    "updatedAt": "2026-11-14T06:01:54Z",
-    "pushedAt": "2026-12-20T15:08:47Z",
-    "headCommit": "cabd990d022701cab9252abf3a712390959efe5c",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "benjmhart.queues",
-        "name": "Queues",
-        "version": "0.57.1",
-        "minHerdrVersion": "0.9.3",
-        "description": "Your own queues (personal, work, ...) of the agents waiting on you, on every machine; Enter jumps there",
-        "platforms": [
-          "linux",
-          "macos",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-14T06:30:34.205Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
   },
   {
     "id": 1398954110,
@@ -52804,7 +53122,7 @@
       }
     ],
     "firstSeenAt": "2026-12-18T22:00:33.075Z",
-    "starsDelta7d": null,
+    "starsDelta7d": 0,
     "starsDelta30d": null
   },
   {
@@ -52964,48 +53282,6 @@
       }
     ],
     "firstSeenAt": "2026-10-28T17:30:29.439Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1374571280,
-    "fullName": "mayaton/herdr-repo-picker",
-    "owner": "mayaton",
-    "name": "herdr-repo-picker",
-    "description": "A herdr plugin that opens an overlay pane to fuzzy-pick a ghq repository and jump to its workspace.",
-    "url": "https://github.com/mayaton/herdr-repo-picker",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Rust",
-    "topics": [
-      "fuzzy-finder",
-      "ghq",
-      "herdr",
-      "herdr-plugin",
-      "ratatui",
-      "rust",
-      "tui"
-    ],
-    "createdAt": "2026-09-17T14:30:04Z",
-    "updatedAt": "2026-11-01T13:08:48Z",
-    "pushedAt": "2026-12-17T19:02:56Z",
-    "headCommit": "ee65dfe73040fe56dfea2efd2c3d0491aba5501a",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-repo-picker",
-        "name": "herdr-repo-picker",
-        "version": "0.2.0",
-        "minHerdrVersion": "0.7.4",
-        "description": "A herdr plugin that opens a popup pane to pick a ghq repository and jump to its workspace.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-09-17T17:01:28.276Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -53373,42 +53649,6 @@
       }
     ],
     "firstSeenAt": "2026-10-29T04:01:00.709Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1455501013,
-    "fullName": "owpac/herdr-omnibar",
-    "owner": "owpac",
-    "name": "herdr-omnibar",
-    "description": "One bar to go to an agent, a tab or a workspace of herdr, and to create a tab, a split or a worktree.",
-    "url": "https://github.com/owpac/herdr-omnibar",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 3,
-    "language": "Rust",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-11-12T15:43:12Z",
-    "updatedAt": "2026-11-13T01:19:01Z",
-    "pushedAt": "2026-12-17T03:54:26Z",
-    "headCommit": "d5936e9e0ad83c290bd6d0b8bf0d47f4f0ef2430",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-omnibar",
-        "name": "Omnibar",
-        "version": "2026.12.2",
-        "minHerdrVersion": "0.9.0",
-        "description": "One bar to go to an agent, a tab or a workspace, and to create a tab or a worktree",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-13T01:30:34.096Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -55036,42 +55276,6 @@
     "starsDelta30d": null
   },
   {
-    "id": 1460553636,
-    "fullName": "rine-network-dev/rine-herdr",
-    "owner": "rine-network-dev",
-    "name": "rine-herdr",
-    "description": "Herdr plugin for rine.network - E2EE messaging infrastructure for AI agents (mirror of codeberg.org/rine/rine-herdr)",
-    "url": "https://github.com/rine-network-dev/rine-herdr",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "TypeScript",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-11-16T20:47:39Z",
-    "updatedAt": "2026-11-16T20:47:54Z",
-    "pushedAt": "2026-12-14T13:35:17Z",
-    "headCommit": "773b5fde042f77fa16727d20e755ff3c4c42c8a9",
-    "manifests": [
-      {
-        "path": "plugin/herdr-plugin.toml",
-        "id": "rine-herdr",
-        "name": "rine",
-        "version": "0.2.1",
-        "minHerdrVersion": "0.9.5",
-        "description": "E2E-encrypted rine identities for herdr agent panes, delivery by agent state, and a reviewed contact policy.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-11-16T21:30:33.754Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
     "id": 1480123193,
     "fullName": "coffeemakesmecode/herdr-thumbwheel",
     "owner": "coffeemakesmecode",
@@ -55181,46 +55385,6 @@
       }
     ],
     "firstSeenAt": "2026-12-10T04:00:33.010Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": null
-  },
-  {
-    "id": 1494099651,
-    "fullName": "UNICKCHENG/Herdr-Git-Workspace",
-    "owner": "UNICKCHENG",
-    "name": "Herdr-Git-Workspace",
-    "description": "A Herdr App layout for browsing files, staging changes, reviewing Git history, and tracking pull requests and issues in local and SSH workspaces.",
-    "url": "https://github.com/UNICKCHENG/Herdr-Git-Workspace",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "JavaScript",
-    "topics": [
-      "herdr",
-      "herdr-layout",
-      "herdr-mod",
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-12-12T16:14:06Z",
-    "updatedAt": "2026-12-12T17:06:32Z",
-    "pushedAt": "2026-12-14T01:58:02Z",
-    "headCommit": "bbeddc9a15ea7f674f6814b940081083014bf351",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-git-workspace",
-        "name": "Herdr-Git-Workspace",
-        "version": "0.4.0",
-        "minHerdrVersion": "0.7.0",
-        "description": "Add a Git sidebar to Herdr App for local and SSH projects. Preview files, manage ports, stage changes, review history, and track pull requests and issues. Installation requires Node.js 22+.",
-        "platforms": [
-          "macos",
-          "linux",
-          "windows"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-12T18:00:33.059Z",
     "starsDelta7d": 0,
     "starsDelta30d": null
   },
@@ -56427,42 +56591,6 @@
     "starsDelta30d": null
   },
   {
-    "id": 1489887835,
-    "fullName": "pskfshr/conversation-toc",
-    "owner": "pskfshr",
-    "name": "conversation-toc",
-    "description": "Herdr Plugin: Quick-jump through conversation history with AI agents",
-    "url": "https://github.com/pskfshr/conversation-toc",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Python",
-    "topics": [
-      "herdr-plugin"
-    ],
-    "createdAt": "2026-12-09T12:50:31Z",
-    "updatedAt": "2026-12-09T13:19:34Z",
-    "pushedAt": "2026-12-09T16:22:50Z",
-    "headCommit": "d43ec29bd27bae0f6ca3933deb64ccfb20f0d18f",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "conversation-toc",
-        "name": "Conversation TOC",
-        "version": "0.2.3",
-        "minHerdrVersion": "0.9.0",
-        "description": "Quick-jump Table of Contents & persistent side panel for AI coding agents",
-        "platforms": [
-          "macos",
-          "linux"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-12-09T14:00:33.063Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": null
-  },
-  {
     "id": 1471740329,
     "fullName": "isseii10/herdr-vipicker",
     "owner": "isseii10",
@@ -56496,7 +56624,7 @@
     ],
     "firstSeenAt": "2026-11-25T12:30:33.661Z",
     "starsDelta7d": 0,
-    "starsDelta30d": null
+    "starsDelta30d": 0
   },
   {
     "id": 1489381584,
@@ -57700,7 +57828,7 @@
     "description": "Every git repo in your Herdr workspace in one Changes panel - grouped diffs, ahead/behind, commit per repo or all at once.",
     "url": "https://github.com/driloncitaku/multi-repo-changes",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "openIssues": 0,
     "language": "JavaScript",
     "topics": [
@@ -60363,7 +60491,7 @@
     ],
     "firstSeenAt": "2026-11-25T17:00:33.838Z",
     "starsDelta7d": 0,
-    "starsDelta30d": null
+    "starsDelta30d": 0
   },
   {
     "id": 1468187547,
@@ -65737,44 +65865,6 @@
       }
     ],
     "firstSeenAt": "2026-10-01T08:00:49.838Z",
-    "starsDelta7d": 0,
-    "starsDelta30d": 0
-  },
-  {
-    "id": 1419965473,
-    "fullName": "jlapenna/herdr-overview",
-    "owner": "jlapenna",
-    "name": "herdr-overview",
-    "description": "One-tab grid of every Herdr coding agent, local session plus saved machines. Overview and live-attach modes.",
-    "url": "https://github.com/jlapenna/herdr-overview",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "Shell",
-    "topics": [
-      "herdr",
-      "herdr-plugin",
-      "multiplexer"
-    ],
-    "createdAt": "2026-10-14T23:49:47Z",
-    "updatedAt": "2026-11-24T02:10:12Z",
-    "pushedAt": "2026-11-04T07:31:12Z",
-    "headCommit": "2cf054f47b67d507a7066ea451db31541db1904f",
-    "manifests": [
-      {
-        "path": "herdr-plugin.toml",
-        "id": "herdr-overview",
-        "name": "Overview",
-        "version": "0.1.0",
-        "minHerdrVersion": "0.9.0",
-        "description": "One-tab grid of every coding agent: local session plus saved machines. Read-only overview or live attach.",
-        "platforms": [
-          "linux",
-          "macos"
-        ]
-      }
-    ],
-    "firstSeenAt": "2026-10-15T00:30:17.649Z",
     "starsDelta7d": 0,
     "starsDelta30d": 0
   },
@@ -72993,7 +73083,7 @@
     "description": "Herdr plugin: list agent tabs vertically in the Agents panel, grouped by workspace",
     "url": "https://github.com/tyamanak/herdr-tab-sidebar",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "openIssues": 0,
     "language": "Python",
     "topics": [
